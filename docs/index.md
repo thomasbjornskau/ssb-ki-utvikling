@@ -1,4 +1,4 @@
-# KI utvikling i SSB
+# KI-utvikling i SSB
 
 <p class="ingress">KI-verktøy skriver allerede kode, forklarer feilmeldinger og foreslår tester hos oss. Denne portalen sier hva som er lov, hvordan det gjøres godt, og hvor vi deler det vi lærer. Den samler regler, oppsett og guider på ett sted, forankret i SSBs arkitekturbeslutninger.</p>
 
