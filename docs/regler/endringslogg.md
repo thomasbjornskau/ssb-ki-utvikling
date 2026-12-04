@@ -6,6 +6,7 @@
 
 | Dato | Endring | Side |
 |---|---|---|
+| 04.12.2026 | Versjon 2.2: bygger på hele ki-praksis, ADR0039, github-copilot og ssb-agent-skills. Kategoriene beholdes, ADR0039 vises som foreslått, hullet krymper til upubliserte tall, ny guide om felles skills | Alle |
 | 26.11.2026 | Versjon 2.1: regler med kilde fra ADR0035 og ADR0038, hullet om data, S724 for statistikere | Regler, Verktøy, Data, For statistikere, Endringer |
 | 25.11.2026 | Versjon 2 av forslaget: samlet struktur med ki-praksis | Alle |
 | 25.11.2026 | Første skisse til diskusjon i KI-gruppen | Alle |

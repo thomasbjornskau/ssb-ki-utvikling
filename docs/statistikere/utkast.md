@@ -48,4 +48,4 @@ Kode som produserer statistikk kan være feil uten å feile. Den kjører, gir ta
 
 - [skriv-presise-prompts](https://ki-praksis.intern.ssb.no/praksis/skriv-presise-prompts)
 - [verifiser-og-test](https://ki-praksis.intern.ssb.no/praksis/verifiser-og-test)
-- [Grønn og rød sone](../bevisst-bruk/soner.md)
+- [Bevisst bruk](../koding/bevisst-bruk.md)

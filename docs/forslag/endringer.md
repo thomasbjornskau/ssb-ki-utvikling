@@ -1,60 +1,62 @@
 # Endringer i ki-praksis
 
-<p class="ingress">De konkrete endringene forslaget krever, i den rekkefølgen vi mener de bør gjøres. De første gir mest orientering for minst arbeid. De siste kan vente.</p>
+<p class="ingress">Versjon 2.2 bygger på koden og alle guidene i ki-praksis, ADR0035, ADR0038 og ADR0039, referanserepoet github-copilot og skill-biblioteket ssb-agent-skills. Listen er kortere enn i 2.1, fordi ki-praksis allerede har løst mye av det vi foreslo.</p>
 
-!!! note "Grunnlag"
-    Forslagene bygger på README, filnavn og `verktoy.json` i ki-praksis, og på ADR0035 og ADR0038. Forsiden (`src/app/page.tsx`) og guidene er ikke lest. Noe kan allerede være løst.
+## Endringer i ki-praksis
 
-## Utenfor ki-praksis, men viktigst
+**1. Vis status på ADR-ene.** <span class="status endres">Endres</span>
+ADR0039 er foreslått, men omtales som et krav i sju guider. Løsningen er én endring i koden, ikke sju i tekstene: legg til status i `src/lib/adr.ts`, og la `AdrTekst` og `remark-adr-links` skrive «ADR0039 (foreslått)» når en ADR ikke er akseptert. Da oppdateres alle omtalene automatisk den dagen ADR-en vedtas. «Påkrevd i SSB» i *Filer agentene leser* og *Sett opp Copilot i VS Code* endres for hånd til «foreslått krav».
+*Hvor:* `src/lib/adr.ts`, `src/components/adr-tekst.tsx`, `src/lib/remark-adr-links.ts`. *Arbeid:* lite.
 
-**0. Tillegg om data i ADR0035.** <span class="status nytt">Nytt</span>
-Ingen ADR sier hvilke data som kan gå inn i KI-verktøyene. Uten det kan verken hovedregelen, datanivåene eller tillegget om taushetsplikt stå som regel i ki-praksis, bare som forslag. KI-gruppen bør be om et tillegg i [ADR0035](https://github.com/statisticsnorway/adr/blob/main/docs/0035-retningslinjer-for-sikker-koding.md), som gjelder agentiske kodeverktøy allerede.
-*Hvem:* tech leads, Sikkerhetssenteret og seksjon for IT-arkitektur, som har myndighet over ADR0035. *Grunnlag:* [Data og taushetsplikt](../regler/data.md).
+**2. Tillegg om upubliserte tall.** <span class="status endres">Endres</span>
+Én linje i *Data, hemmeligheter og personvern*, med kilde i retningslinjene i github-copilot når de er oppdatert (se punkt A under). Forslag til tekst står på [Data og taushetsplikt](../regler/data.md).
+*Hvor:* `content/guides/data-og-personvern.mdx`. *Arbeid:* lite.
 
-## Først: orientering
-
-**1. Forsiden får innganger etter målgruppe.** <span class="status endres">Endres</span>
-I dag har forsiden fem steg for å komme i gang og innganger til innholdet. Forslaget er å legge til hvem siden er for, en tabell over hvor du bør begynne, og hovedregelen: start med dataene, ikke verktøyet. Se [forsiden i dette forslaget](../index.md).
+**3. Hvem portalen er for.** <span class="status endres">Endres</span>
+Én linje på forsiden om at stegene gjelder utviklere på ekspertteam (ADR0038), og en lenke for statistikere som skriver kode.
 *Hvor:* `src/app/page.tsx`. *Arbeid:* lite.
 
-**2. Kategoriene blir områder med egen side.** <span class="status endres">Endres</span>
-Hver kategori får en egen side med en ingress, en oversiktsfigur og listen over guidene, på samme måte som områdesidene her. Guidebiblioteket med søk beholdes som det er.
-*Hvor:* `src/lib/guides.ts` (kategoriene), en ny rute for områdene, menyen. *Arbeid:* middels.
+**4. Ny guide: Bruk felles skills.** <span class="status nytt">Nytt</span>
+Forklarer forskjellen mellom eksemplene i github-copilot (kopier og tilpass) og ssb-agent-skills (installer og oppdater). Fyller løftet om ferdige skills under «Kommer senere» på forsiden. Utkast: [Bruk felles skills](../repoet/felles-skills.md).
+*Hvor:* `content/guides/bruk-felles-skills.mdx`, kategori `oppsett`. *Arbeid:* lite, når spørsmålene i punkt B er besvart.
 
-**3. Ny endringslogg.** <span class="status nytt">Nytt</span>
-Alle guidene har allerede `updated` i frontmatter. En side som lister guidene etter siste endring, gir en endringslogg nesten gratis.
-*Hvor:* en ny rute, for eksempel `/nytt`. *Arbeid:* lite.
+**5. Ny guide: Bevisst bruk.** <span class="status nytt">Nytt</span>
+Grønn og rød sone, oversatt til statistikkarbeid. Merkes som forslag. *Styrker og fallgruver* lenker videre. Utkast: [Bevisst bruk](../koding/bevisst-bruk.md).
+*Hvor:* `content/guides/bevisst-bruk.mdx`, kategori `koding`. *Arbeid:* lite. På samme måte kan en kort guide om [KI-kompetanse](../regler/kompetanse.md) legges i `regler`.
 
-## Deretter: innhold
+**6. Ny kategori og ny status for statistikere.** <span class="status venter">Venter</span>
+Kategorien `statistiker` i `guides.ts`, og statusen `venter` i `verktoy.json` for verktøy i Dapla Lab. Fylles når spørsmålene på [For statistikere](../statistikere/index.md) er avklart.
+*Hvor:* `src/lib/guides.ts`, `src/lib/data.ts`, `content/data/verktoy.json`. *Arbeid:* middels.
 
-**4. Tillegg om taushetsplikt i *data-og-personvern*, og vedtatte regler i *regler-for-ki-bruk*.** <span class="status endres">Endres</span>
-Statistikklovens taushetsplikt og regelen om at upubliserte tall alltid er taushetsbelagte. Gjelder også utviklere, ikke bare statistikere. Står som forslag til punkt 0 er på plass. De fem reglene fra ADR0035 kan derimot stå som regler nå, samlet i én tabell. Se [Regler](../regler/index.md).
+**7. Endringslogg.** <span class="status nytt">Nytt</span>
+En side som lister guidene etter `updated`. Gir mer verdi etter hvert som guidene endres.
+*Hvor:* ny rute, for eksempel `/nytt`. *Arbeid:* lite. Kan vente.
 
-**5. Datanivå og «ikke tillatt» på verktøysiden.** <span class="status endres">Endres</span>
-Vise hvilke data som kan gå inn i de tillatte verktøyene (forslag, se punkt 0), og hva som ikke er tillatt etter ADR0035: private abonnement og autonome agenter. Forslaget krever også en tredje status, `venter`, i `verktoy.json` for Dapla Lab-verktøyene, med merknad om lisens via S724. Det er en endring i skjemaet i `src/lib/data.ts`. Se [Verktøy og datanivå](../regler/verktoy.md).
+## Utenfor ki-praksis
 
-**6. Figur til *filer-agentene-leser*.** <span class="status endres">Endres</span>
-En oversikt over hvilke filer hvert verktøy leser. Se [Filer agentene leser](../tilpasning/filer.md).
+**A. Upubliserte tall i retningslinjene.** Ett punkt i `guidelines.md` punkt 6 i github-copilot. Eier: Tech Lead Forum. Forslag til tekst på [Data og taushetsplikt](../regler/data.md). Dette er forutsetningen for punkt 2.
 
-**7. Nytt område: Bevisst bruk.** <span class="status nytt">Nytt</span>
-To guider i den nye kategorien `bevisst`. *styrker-og-begrensninger* lenker videre hit. Guidene merkes som forslag fordi de ikke har en ADR som kilde.
+**B. Eierskap til ssb-agent-skills.** Hvem eier biblioteket, hva skal til for at en skill tas inn, virker `gh skill` i Dapla Lab, og er rådet om å lime inn en personlig tilgangsnøkkel i tråd med sikkerhetsrådene? Biblioteket bør også ryddes for malkode (fizzbuzz, notebooks, config).
 
-## Senere
+**C. Omfanget av ADR0039.** Beslutningen gjelder «alle repoer i SSB», konteksten gjelder applikasjonsutvikling. Bør avklares før ADR-en vedtas, fordi svaret avgjør om repoer i statistikkproduksjonen er omfattet.
 
-**8. Om-side og slik bidrar du.** <span class="status nytt">Nytt</span>
-README-en forklarer godt hvordan man bidrar, men bare for den som leser repoet. En side i portalen gjør det synlig for alle. *ressurser* flyttes hit.
+**D. Statistikersporet.** Se spørsmålene på [For statistikere](../statistikere/index.md).
 
-**9. Plass for statistikere.** <span class="status venter">Venter</span>
-Et område som er synlig, men sier at innholdet kommer. ADR0038 holder statistikere utenfor og viser til S724, seksjon for dataplattform. Området bør si det, så statistikere vet hvem de skal spørre. Fylles når statistikersporet starter.
+## Fjernet siden versjon 2.1
 
-**10. Nytt og innsikt.** <span class="status nytt">Nytt</span>
-Månedlige nyheter og tall om bruk. Avhenger av hvem som skal skrive dem.
+| Forslag i 2.1 | Hvorfor det er fjernet |
+|---|---|
+| Tabell over vedtatte regler | *Regler for KI-verktøy* har det allerede, i «Kortversjonen» |
+| Slå sammen kategoriene til områder | De seks kategoriene i ki-praksis fungerer. «Gjør repoet klart for agenter» er det vi kalte Tilpasning |
+| Tillegg om data i ADR0035 | Retningslinjene i github-copilot dekker mikrodata og personopplysninger. Bare upubliserte tall mangler, og det hører hjemme i retningslinjene (punkt A) |
+| «Ikke tillatt» på verktøysiden | Står i *Regler for KI-verktøy* og *Zed, GitHub.com og klienter som avklares*, også coding agent |
+| Figur over filene agentene leser | *Filer agentene leser* har en tabell med bedre grunnlag |
+| Egne områder for Bevisst bruk og Nytt og innsikt | Bevisst bruk blir én guide. Innsikt kan vente |
 
 ## Det vi ikke foreslår å endre
 
-Selve guidene, kravet om kilde for hver regel, datafilene for verktøy og modeller, Designsystemet og driften på NAIS. Det fungerer, og forslaget bygger på det.
+Guidene ellers, kildekravet, datafilene for verktøy og modeller, Designsystemet, driften på NAIS og referanserepoet.
 
-## Åpne spørsmål
+## Åpent spørsmål
 
-- **Figurene og Designsystemet.** Konseptfigurene følger SSBs profil. Portalen bruker Designsystemet. Skal figurene tilpasses portalen, eller er SSB-profilen riktig for figurer?
-- **Hvem eier områdetekstene?** Guidene har eiere gjennom kildene. Ingressene og forsiden har ikke det.
+**Figurene og Designsystemet.** Figurene her følger SSBs profil. Portalen bruker Designsystemet. Skal figurene tilpasses portalen, eller er SSB-profilen riktig for figurer?

@@ -1,53 +1,49 @@
-# Regler
+# Regler og rammer
 
-<p class="ingress">Reglene svarer på tre spørsmål: hvilke verktøy du kan bruke, hvilke data som kan gå inn i dem, og hvordan du hindrer at noe lekker ut av repoet. Hver regel viser til kilden sin, som regel en arkitekturbeslutning (ADR). Det som ikke har en kilde, er merket som forslag.</p>
+<p class="ingress">Det som gjelder for alle som bruker KI-verktøy i SSB. Reglene i ki-praksis har kilder, og kildene er bedre enn vi trodde i versjon 2.1. Ett hull står igjen, og én kilde er ennå bare et forslag.</p>
 
 <figure class="figur" id="figur-1" markdown="span">
-  [![Verktøy og datanivå. Verktøystatus etter ADR0035 og ADR0038 mot tre datanivåer som ennå ikke har kilde](../figurer/1-verktoy-og-datanivaa.svg){ loading=lazy }](../figurer/1-verktoy-og-datanivaa.svg)
+  [![Verktøy og datanivå. Verktøystatus med kilde, datanivåer der bare åpent og internt er forslag](../figurer/1-verktoy-og-datanivaa.svg){ loading=lazy }](../figurer/1-verktoy-og-datanivaa.svg)
   <figcaption>Figur 1. Verktøy og datanivå · <a href="../figurer/1-verktoy-og-datanivaa.svg" download>Last ned SVG</a></figcaption>
 </figure>
 
-## Innhold i området
+## Guidene
 
-| Side | Merke | Hva du finner |
+| Guide | Merke | Hva den handler om |
 |---|---|---|
-| [regler-for-ki-bruk](https://ki-praksis.intern.ssb.no/praksis/regler-for-ki-bruk) | <span class="status endres">Endres</span> | Reglene, med kilder. Forslag: tabellen over vedtatte regler, hovedregelen og figur 1 øverst |
-| [data-og-personvern](https://ki-praksis.intern.ssb.no/praksis/data-og-personvern) | <span class="status endres">Endres</span> | Personvern i kode. Forslag: tillegg om taushetsplikt, se [Data og taushetsplikt](data.md) |
-| [beskytt-repoet](https://ki-praksis.intern.ssb.no/praksis/beskytt-repoet) | <span class="status kp">Fra ki-praksis</span> | Hva agentene ikke skal få lese |
-| [Verktøy](https://ki-praksis.intern.ssb.no/verktoy) | <span class="status endres">Endres</span> | Tillatte verktøy. Forslag: datanivå, se [Verktøy og datanivå](verktoy.md) |
-| [Modeller](https://ki-praksis.intern.ssb.no/modeller) | <span class="status kp">Fra ki-praksis</span> | Modellene som er slått på for SSB |
-| [Endringslogg](endringslogg.md) | <span class="status nytt">Nytt</span> | Hva som er endret, og når |
+| [Regler for KI-verktøy i SSB](https://ki-praksis.intern.ssb.no/praksis/regler-for-ki-bruk) | <span class="status kp">Fra ki-praksis</span> | Godkjente modeller, ingen autopilot, ansvar, hvem som får lisens og oppsett per klient. Dekker alt vi foreslo i versjon 2.1. |
+| [Data, hemmeligheter og personvern](https://ki-praksis.intern.ssb.no/praksis/data-og-personvern) | <span class="status endres">Endres</span> | Ekte data, fødselsnumre, hemmeligheter, produksjonsdata og Content Exclusion. **Forslag:** tillegg om upubliserte tall, se [Data og taushetsplikt](data.md). |
+| [KI-kompetanse](kompetanse.md) | <span class="status nytt">Nytt</span> | Kravet i KI-forordningen, og hvordan opplæringen henger sammen med portalen. |
+| [Endringslogg](endringslogg.md) | <span class="status nytt">Nytt</span> | Hva som er endret, og når. |
 
-## Det som er vedtatt
+## Hva som er dekket, og av hva
 
-Disse reglene står i [ADR0035](https://github.com/statisticsnorway/adr/blob/main/docs/0035-retningslinjer-for-sikker-koding.md), og gjelder med og uten KI-verktøy. De er vedtatt, og kan stå som regler i ki-praksis uten forbehold.
+| Tema | Kilde | Status |
+|---|---|---|
+| Godkjente modeller, ingen autopilot, ansvar | ADR0035 | Akseptert |
+| Copilot Business, hvem som får lisens | ADR0038 | Akseptert |
+| `AGENTS.md` i alle repoer der teamet bruker agenter | ADR0039 | **Foreslått** |
+| Håndheving i GitHub: beskyttet gren, påkrevd gjennomgang, secret scanning | ADR0039, retningslinjene i github-copilot punkt 7 | Foreslått / veiledende |
+| Ikke ekte data, personopplysninger eller hemmeligheter til agenten | Retningslinjene i github-copilot punkt 5–6, *data-og-personvern* | Veiledende |
+| Upubliserte tall | Ingen | <span class="status avklares">Mangler</span> |
 
-| Regel | Kilde |
-|---|---|
-| Bruk bare godkjente modeller, gjennom lisenser som administreres sentralt. Private abonnement er altså ikke tillatt. | ADR0035 |
-| KI skal ikke arbeide på egen hånd. Agenten skal be om godkjenning før den gjør noe på maskinen din, og du skal vite hvilke kommandoer og hvilken kode som kjører. | ADR0035 |
-| Du har alltid ansvaret for å kontrollere og godkjenne forslag og endringer. | ADR0035 |
-| Du er like ansvarlig for koden uansett hvilket verktøy som skrev den. | ADR0035 |
-| Minst ett annet teammedlem skal gå gjennom koden før den flettes til main. | ADR0035 |
-| GitHub Copilot Business er løsningen for agentiske kodeverktøy. | ADR0038 |
+## ADR0039 er et forslag
 
-## Det som mangler: data
+ki-praksis skriver at `AGENTS.md` er «påkrevd i SSB», og viser til ADR0039 i sju guider. ADR-en har status *foreslått*. Det kan godt bli vedtatt slik, men portalen bør ikke si det før det er det. En portal som bygger troverdigheten sin på kilder, må vise forskjellen mellom vedtatt og foreslått.
 
-**Ingen ADR sier hvilke data som kan gå inn i KI-verktøyene.** ADR0035 handler om sikker koding: tester, skanning, gjennomgang og drift. ADR0038 handler om valg av verktøy. Ingen av dem nevner taushetsplikt, personopplysninger, hemmeligheter eller upubliserte tall.
+<span class="status endres">Endres</span> Forslaget løses med én endring i koden, ikke i sju guider. Se punkt 1 i [Endringer](../forslag/endringer.md).
 
-Forslaget til hovedregel fyller dette hullet:
+## Hullet: upubliserte tall
 
-**Start med dataene, ikke med verktøyet.** Et tillatt verktøy gjør ikke taushetsbelagte data trygge å lime inn. Spør først om dataene er åpne, interne eller taushetsbelagte. Deretter hvilket verktøy som er tillatt for dem.
-
-<span class="status nytt">Nytt</span> Regelen er et forslag. Etter kildekravet i ki-praksis kan den ikke stå som regel før den har en kilde. Forslaget er derfor at KI-gruppen ber dem som har myndighet over ADR0035 (tech leads, Sikkerhetssenteret og seksjon for IT-arkitektur) om et tillegg om data. Se [Endringer](../forslag/endringer.md).
+Retningslinjene i github-copilot dekker mikrodata og personopplysninger godt. De dekker ikke aggregerte tall som ennå ikke er publisert. Slike tall er ikke personopplysninger, men de skal ikke ut før publisering. Det naturlige stedet å tette hullet er punkt 6 i retningslinjene, som Tech Lead Forum eier. Se [Data og taushetsplikt](data.md).
 
 ## Kildene
 
-| ADR | Status | Dato | Myndighet | Gjelder |
+| Kilde | Status | Dato | Eier | Gjelder |
 |---|---|---|---|---|
 | [ADR0035 – Retningslinjer for sikker koding](https://github.com/statisticsnorway/adr/blob/main/docs/0035-retningslinjer-for-sikker-koding.md) | Akseptert | 22.09.2025 | Tech leads, Sikkerhetssenteret, seksjon for IT-arkitektur | Applikasjonsutvikling i avdeling 700 |
 | [ADR0038 – Bruk av agentiske kodeverktøy i applikasjonsutvikling](https://github.com/statisticsnorway/adr/blob/main/docs/0038-bruk-av-agentiske-kodeverktøy-i-applikasjonsutvikling.md) | Akseptert | 24.04.2026 | Tech Lead Forum, AM700 | Utviklere på ekspertteam med tech lead |
-
-I tillegg: retningslinjene i [statisticsnorway/github-copilot](https://github.com/statisticsnorway/github-copilot).
+| [ADR0039 – Standardiserte agentinstruksjonsfiler i repoer](https://github.com/statisticsnorway/adr/blob/main/docs/0039-standardiserte-agentinstruksjonsfiler-i-repoer.md) | **Foreslått** | 05.10.2026 | Tech Lead Forum, AM700 | Alle repoer i SSB der teamet bruker KI-kodeagenter |
+| [Retningslinjene i github-copilot](https://github.com/statisticsnorway/github-copilot/blob/main/guidelines.md) | Veiledende | – | Tech Lead Forum | Instruksjonsfiler i SSB-repoer |
 
 Repoene er interne. Lenkene virker for dem som har tilgang til statisticsnorway på GitHub.

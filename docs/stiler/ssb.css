@@ -67,6 +67,7 @@
   border-radius: 1em;
   border: 1px solid;
   vertical-align: middle;
+  white-space: nowrap;
 }
 .md-typeset .status.forslag { color: #4b2fb0; border-color: #7e5ee8; border-style: dashed; background: #f2f0ff; }
 .md-typeset .status.avklares { color: #5e787a; border-color: #b9c5c6; border-style: dashed; background: #f3f5f5; }

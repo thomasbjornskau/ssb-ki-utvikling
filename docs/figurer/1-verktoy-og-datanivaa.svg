@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
 <rect x="0" y="0" width="1920" height="1080" fill="#ffffff"/>
 <text x="60" y="92" font-family="Roboto Condensed, Arial Narrow, Arial, sans-serif" font-size="46" font-weight="700" fill="#274247" text-anchor="start">Verktøy og datanivå</text>
-<text x="60" y="136" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="24" font-weight="400" fill="#5e787a" text-anchor="start">Verktøystatusen har kilde i ADR0035 og ADR0038. Datanivåene har ingen kilde ennå</text>
+<text x="60" y="136" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="24" font-weight="400" fill="#5e787a" text-anchor="start">Verktøystatus og taushetsbelagte data har kilde. Åpent, internt og upubliserte tall er forslag</text>
 <rect x="1760.6" y="64" width="99.39999999999999" height="34" rx="17" fill="#f2f0ff" stroke="#7e5ee8" stroke-width="1" stroke-dasharray="8 6"/>
 <text x="1810.3" y="87" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#4b2fb0" text-anchor="middle">FORSLAG</text>
 <rect x="1641.0" y="64" width="109.6" height="34" rx="17" fill="#ffffff" stroke="#274247" stroke-width="1"/>
@@ -18,21 +18,22 @@
 <text x="1514" y="366" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">og verktoy.json.</text>
 <circle cx="1484" cy="409" r="17" fill="#274247"/>
 <text x="1484" y="415" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
-<text x="1514" y="416" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#274247" text-anchor="start">Ingen ADR dekker data</text>
-<text x="1514" y="444" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">Datanivåene er et forslag.</text>
-<text x="1514" y="468" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">KI-gruppen bør be om et</text>
-<text x="1514" y="492" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">tillegg i ADR0035.</text>
+<text x="1514" y="416" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#274247" text-anchor="start">Taushetsbelagt har kilde</text>
+<text x="1514" y="444" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">Retningslinjene i github-copilot</text>
+<text x="1514" y="468" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">og data-og-personvern: ikke</text>
+<text x="1514" y="492" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">mikrodata eller personopplysninger.</text>
 <circle cx="1484" cy="535" r="17" fill="#274247"/>
 <text x="1484" y="541" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
-<text x="1514" y="542" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#274247" text-anchor="start">Taushetsbelagt: nei</text>
-<text x="1514" y="570" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">Ingen tillatte verktøy skal få</text>
-<text x="1514" y="594" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">mikrodata eller upubliserte tall.</text>
-<circle cx="1484" cy="637" r="17" fill="#274247"/>
-<text x="1484" y="643" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
-<text x="1514" y="644" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#274247" text-anchor="start">Dapla Lab er det åpne</text>
-<text x="1514" y="672" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">Statistikere er utenfor</text>
-<text x="1514" y="696" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">ADR0038. Lisens via S724,</text>
-<text x="1514" y="720" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">seksjon for dataplattform.</text>
+<text x="1514" y="542" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#274247" text-anchor="start">Upubliserte tall mangler</text>
+<text x="1514" y="570" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">Aggregater før publisering er</text>
+<text x="1514" y="594" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">ikke nevnt. Forslag: tillegg i</text>
+<text x="1514" y="618" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">retningslinjene punkt 6.</text>
+<circle cx="1484" cy="661" r="17" fill="#274247"/>
+<text x="1484" y="667" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="1514" y="668" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#274247" text-anchor="start">Dapla Lab er det åpne</text>
+<text x="1514" y="696" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">Statistikere er utenfor</text>
+<text x="1514" y="720" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">ADR0038. Lisens via S724,</text>
+<text x="1514" y="744" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">seksjon for dataplattform.</text>
 <rect x="60" y="1027" width="26" height="22" rx="2" fill="#ecfeed" stroke="#00824d" stroke-width="1"/>
 <text x="96" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#274247" text-anchor="start">Tillatt</text>
 <rect x="188.8" y="1027" width="26" height="22" rx="2" fill="#ffffff" stroke="#00824d" stroke-width="1"/>
@@ -42,8 +43,8 @@
 <rect x="513.6" y="1027" width="26" height="22" rx="2" fill="#ffffff" stroke="#b9c5c6" stroke-width="1" stroke-dasharray="6 5"/>
 <text x="549.6" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#274247" text-anchor="start">Avklares eller venter</text>
 <rect x="760.0" y="1027" width="26" height="22" rx="2" fill="#f2f0ff" stroke="#7e5ee8" stroke-width="1" stroke-dasharray="8 6"/>
-<text x="796.0" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#274247" text-anchor="start">Forslag uten kilde</text>
-<text x="1860" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="end">26.11.2026 · Versjon 2.1, skisse til diskusjon · KI-gruppen, avdeling 700</text>
+<text x="796.0" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#274247" text-anchor="start">Datanivå uten kilde</text>
+<text x="1860" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="end">04.12.2026 · Versjon 2.2, skisse til diskusjon · KI-gruppen, avdeling 700</text>
 <rect x="306" y="196" width="258" height="182" rx="2" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
 <text x="324" y="234" font-family="Roboto, Arial, sans-serif" font-size="21" font-weight="700" fill="#274247" text-anchor="start">Tillatt</text>
 <text x="324" y="260" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="start">ADR0038</text>
@@ -78,48 +79,61 @@
 <text x="1210.96" y="330.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">autonome agenter</text>
 <text x="82" y="234" font-family="Roboto, Arial, sans-serif" font-size="18" font-weight="700" fill="#00824d" text-anchor="start">Data</text>
 <text x="82" y="260" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="start">nedover</text>
-<rect x="60" y="398" width="5" height="184" rx="0" fill="#00824d" stroke="none" stroke-width="0"/>
-<text x="82" y="440" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#00824d" text-anchor="start">Åpent</text>
-<text x="82" y="474" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#274247" text-anchor="start">Publisert statistikk,</text>
-<text x="82" y="495" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#274247" text-anchor="start">åpen kode</text>
-<rect x="306" y="398" width="258" height="184" rx="2" fill="#ecfeed" stroke="#00824d" stroke-width="1"/>
-<text x="435.0" y="500.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#00824d" text-anchor="middle">Ja</text>
-<rect x="576" y="398" width="258" height="184" rx="2" fill="#ffffff" stroke="#b9c5c6" stroke-width="1" stroke-dasharray="6 5"/>
-<text x="705.0" y="490.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#5e787a" text-anchor="middle">?</text>
-<text x="705.0" y="522.0" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="middle">avklares</text>
-<rect x="846" y="398" width="258" height="184" rx="2" fill="#ffffff" stroke="#b9c5c6" stroke-width="1" stroke-dasharray="6 5"/>
-<text x="975.0" y="490.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#5e787a" text-anchor="middle">?</text>
-<text x="975.0" y="522.0" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="middle">venter</text>
-<rect x="1116" y="398" width="258" height="184" rx="2" fill="#f3f5f5" stroke="#b9c5c6" stroke-width="1"/>
-<text x="1245.0" y="500.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#dc3400" text-anchor="middle">Nei</text>
-<rect x="60" y="594" width="5" height="184" rx="0" fill="#00824d" stroke="none" stroke-width="0"/>
-<text x="82" y="636" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#00824d" text-anchor="start">Internt</text>
-<text x="82" y="670" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#274247" text-anchor="start">Kode uten data,</text>
-<text x="82" y="691" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#274247" text-anchor="start">dokumentasjon, metadata</text>
-<rect x="306" y="594" width="258" height="184" rx="2" fill="#ffffff" stroke="#00824d" stroke-width="1"/>
-<rect x="306" y="594" width="5" height="184" rx="0" fill="#00824d" stroke="none" stroke-width="0"/>
-<text x="435.0" y="686.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#00824d" text-anchor="middle">Med vilkår</text>
-<text x="435.0" y="718.0" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#274247" text-anchor="middle">se beskytt-repoet</text>
-<rect x="576" y="594" width="258" height="184" rx="2" fill="#ffffff" stroke="#b9c5c6" stroke-width="1" stroke-dasharray="6 5"/>
-<text x="705.0" y="686.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#5e787a" text-anchor="middle">?</text>
-<text x="705.0" y="718.0" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="middle">avklares</text>
-<rect x="846" y="594" width="258" height="184" rx="2" fill="#ffffff" stroke="#b9c5c6" stroke-width="1" stroke-dasharray="6 5"/>
-<text x="975.0" y="686.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#5e787a" text-anchor="middle">?</text>
-<text x="975.0" y="718.0" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="middle">venter</text>
-<rect x="1116" y="594" width="258" height="184" rx="2" fill="#f3f5f5" stroke="#b9c5c6" stroke-width="1"/>
-<text x="1245.0" y="696.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#dc3400" text-anchor="middle">Nei</text>
-<rect x="60" y="790" width="5" height="184" rx="0" fill="#00824d" stroke="none" stroke-width="0"/>
-<text x="82" y="832" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#00824d" text-anchor="start">Taushetsbelagt</text>
-<text x="82" y="866" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#274247" text-anchor="start">Mikrodata,</text>
-<text x="82" y="887" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#274247" text-anchor="start">upubliserte tall</text>
-<rect x="306" y="790" width="258" height="184" rx="2" fill="#f3f5f5" stroke="#b9c5c6" stroke-width="1"/>
-<text x="435.0" y="892.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#dc3400" text-anchor="middle">Nei</text>
-<rect x="576" y="790" width="258" height="184" rx="2" fill="#f3f5f5" stroke="#b9c5c6" stroke-width="1"/>
-<text x="705.0" y="892.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#dc3400" text-anchor="middle">Nei</text>
-<rect x="846" y="790" width="258" height="184" rx="2" fill="#ffffff" stroke="#b9c5c6" stroke-width="1" stroke-dasharray="6 5"/>
-<text x="975.0" y="882.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#5e787a" text-anchor="middle">?</text>
-<text x="975.0" y="914.0" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="middle">kode og data</text>
-<rect x="1116" y="790" width="258" height="184" rx="2" fill="#f3f5f5" stroke="#b9c5c6" stroke-width="1"/>
-<text x="1245.0" y="892.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#dc3400" text-anchor="middle">Nei</text>
-<rect x="54" y="392" width="232" height="588" rx="2" fill="none" stroke="#7e5ee8" stroke-width="1" stroke-dasharray="8 6"/>
+<rect x="60" y="398" width="5" height="136" rx="0" fill="#00824d" stroke="none" stroke-width="0"/>
+<text x="82" y="432" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#00824d" text-anchor="start">Åpent</text>
+<text x="82" y="462" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#274247" text-anchor="start">Publisert statistikk,</text>
+<text x="82" y="483" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#274247" text-anchor="start">åpen kode</text>
+<rect x="306" y="398" width="258" height="136" rx="2" fill="#ecfeed" stroke="#00824d" stroke-width="1"/>
+<text x="435.0" y="476.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#00824d" text-anchor="middle">Ja</text>
+<rect x="576" y="398" width="258" height="136" rx="2" fill="#ffffff" stroke="#b9c5c6" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="705.0" y="466.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#5e787a" text-anchor="middle">?</text>
+<text x="705.0" y="498.0" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="middle">avklares</text>
+<rect x="846" y="398" width="258" height="136" rx="2" fill="#ffffff" stroke="#b9c5c6" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="975.0" y="466.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#5e787a" text-anchor="middle">?</text>
+<text x="975.0" y="498.0" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="middle">venter</text>
+<rect x="1116" y="398" width="258" height="136" rx="2" fill="#f3f5f5" stroke="#b9c5c6" stroke-width="1"/>
+<text x="1245.0" y="476.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#dc3400" text-anchor="middle">Nei</text>
+<rect x="60" y="546" width="5" height="136" rx="0" fill="#00824d" stroke="none" stroke-width="0"/>
+<text x="82" y="580" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#00824d" text-anchor="start">Internt</text>
+<text x="82" y="610" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#274247" text-anchor="start">Kode uten data,</text>
+<text x="82" y="631" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#274247" text-anchor="start">dokumentasjon, metadata</text>
+<rect x="306" y="546" width="258" height="136" rx="2" fill="#ffffff" stroke="#00824d" stroke-width="1"/>
+<rect x="306" y="546" width="5" height="136" rx="0" fill="#00824d" stroke="none" stroke-width="0"/>
+<text x="435.0" y="614.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#00824d" text-anchor="middle">Med vilkår</text>
+<text x="435.0" y="646.0" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#274247" text-anchor="middle">uten URL-er og hemmeligheter</text>
+<rect x="576" y="546" width="258" height="136" rx="2" fill="#ffffff" stroke="#b9c5c6" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="705.0" y="614.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#5e787a" text-anchor="middle">?</text>
+<text x="705.0" y="646.0" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="middle">avklares</text>
+<rect x="846" y="546" width="258" height="136" rx="2" fill="#ffffff" stroke="#b9c5c6" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="975.0" y="614.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#5e787a" text-anchor="middle">?</text>
+<text x="975.0" y="646.0" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="middle">venter</text>
+<rect x="1116" y="546" width="258" height="136" rx="2" fill="#f3f5f5" stroke="#b9c5c6" stroke-width="1"/>
+<text x="1245.0" y="624.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#dc3400" text-anchor="middle">Nei</text>
+<rect x="60" y="694" width="5" height="136" rx="0" fill="#00824d" stroke="none" stroke-width="0"/>
+<text x="82" y="728" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#00824d" text-anchor="start">Taushetsbelagt</text>
+<text x="82" y="758" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#274247" text-anchor="start">Mikrodata,</text>
+<text x="82" y="779" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#274247" text-anchor="start">personopplysninger</text>
+<rect x="306" y="694" width="258" height="136" rx="2" fill="#f3f5f5" stroke="#b9c5c6" stroke-width="1"/>
+<text x="435.0" y="772.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#dc3400" text-anchor="middle">Nei</text>
+<rect x="576" y="694" width="258" height="136" rx="2" fill="#f3f5f5" stroke="#b9c5c6" stroke-width="1"/>
+<text x="705.0" y="772.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#dc3400" text-anchor="middle">Nei</text>
+<rect x="846" y="694" width="258" height="136" rx="2" fill="#ffffff" stroke="#b9c5c6" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="975.0" y="762.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#5e787a" text-anchor="middle">?</text>
+<text x="975.0" y="794.0" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="middle">kode og data</text>
+<rect x="1116" y="694" width="258" height="136" rx="2" fill="#f3f5f5" stroke="#b9c5c6" stroke-width="1"/>
+<text x="1245.0" y="772.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#dc3400" text-anchor="middle">Nei</text>
+<rect x="60" y="842" width="5" height="136" rx="0" fill="#00824d" stroke="none" stroke-width="0"/>
+<text x="82" y="876" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#00824d" text-anchor="start">Upubliserte tall</text>
+<text x="82" y="906" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#274247" text-anchor="start">Tabeller og aggregater</text>
+<text x="82" y="927" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#274247" text-anchor="start">før publisering</text>
+<rect x="306" y="842" width="258" height="136" rx="2" fill="#f3f5f5" stroke="#b9c5c6" stroke-width="1"/>
+<text x="435.0" y="920.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#dc3400" text-anchor="middle">Nei</text>
+<rect x="576" y="842" width="258" height="136" rx="2" fill="#f3f5f5" stroke="#b9c5c6" stroke-width="1"/>
+<text x="705.0" y="920.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#dc3400" text-anchor="middle">Nei</text>
+<rect x="846" y="842" width="258" height="136" rx="2" fill="#f3f5f5" stroke="#b9c5c6" stroke-width="1"/>
+<text x="975.0" y="920.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#dc3400" text-anchor="middle">Nei</text>
+<rect x="1116" y="842" width="258" height="136" rx="2" fill="#f3f5f5" stroke="#b9c5c6" stroke-width="1"/>
+<text x="1245.0" y="920.0" font-family="Roboto, Arial, sans-serif" font-size="26" font-weight="700" fill="#dc3400" text-anchor="middle">Nei</text>
+<rect x="54" y="394" width="232" height="292" rx="2" fill="none" stroke="#7e5ee8" stroke-width="1" stroke-dasharray="8 6"/>
+<rect x="54" y="838" width="232" height="144" rx="2" fill="none" stroke="#7e5ee8" stroke-width="1" stroke-dasharray="8 6"/>
 </svg>

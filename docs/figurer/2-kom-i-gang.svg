@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
 <rect x="0" y="0" width="1920" height="1080" fill="#ffffff"/>
 <text x="60" y="92" font-family="Roboto Condensed, Arial Narrow, Arial, sans-serif" font-size="46" font-weight="700" fill="#274247" text-anchor="start">To innganger, ett felles grunnlag</text>
-<text x="60" y="136" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="24" font-weight="400" fill="#5e787a" text-anchor="start">Utviklere følger guidene i ki-praksis. Statistikersporet venter, men ender i samme vane</text>
+<text x="60" y="136" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="24" font-weight="400" fill="#5e787a" text-anchor="start">Utviklere følger guidene i ki-praksis. Statistikere er formelt utenfor, men i gang nedenfra</text>
 <rect x="1760.6" y="64" width="99.39999999999999" height="34" rx="17" fill="#f2f0ff" stroke="#7e5ee8" stroke-width="1" stroke-dasharray="8 6"/>
 <text x="1810.3" y="87" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#4b2fb0" text-anchor="middle">FORSLAG</text>
 <rect x="1641.0" y="64" width="109.6" height="34" rx="17" fill="#ffffff" stroke="#274247" stroke-width="1"/>
@@ -18,10 +18,10 @@
 <text x="1514" y="366" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">ADR0038 gjelder her.</text>
 <circle cx="1484" cy="409" r="17" fill="#274247"/>
 <text x="1484" y="415" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
-<text x="1514" y="416" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#274247" text-anchor="start">Statistikere: venter</text>
-<text x="1514" y="444" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">I Dapla ligger kode og data</text>
-<text x="1514" y="468" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">sammen. Sporet trenger egne</text>
-<text x="1514" y="492" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">avklaringer og står på vent.</text>
+<text x="1514" y="416" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#274247" text-anchor="start">Statistikere: i gang nedenfra</text>
+<text x="1514" y="444" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">Utenfor ADR0038, men ADR0039,</text>
+<text x="1514" y="468" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">referanserepoet og ssb-agent-</text>
+<text x="1514" y="492" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">skills peker inn. Må avklares.</text>
 <circle cx="1484" cy="535" r="17" fill="#274247"/>
 <text x="1484" y="541" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
 <text x="1514" y="542" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#274247" text-anchor="start">Samme vane til slutt</text>
@@ -43,7 +43,7 @@
 <polyline points="751.6,1039.0 773.6,1039.0" fill="none" stroke="#274247" stroke-width="2" stroke-linejoin="round"/>
 <polygon points="785.6,1039.0 769.6,1046.5 769.6,1031.5" fill="#274247"/>
 <text x="795.6" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#274247" text-anchor="start">Rekkefølge</text>
-<text x="1860" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="end">26.11.2026 · Versjon 2.1, skisse til diskusjon · KI-gruppen, avdeling 700</text>
+<text x="1860" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="end">04.12.2026 · Versjon 2.2, skisse til diskusjon · KI-gruppen, avdeling 700</text>
 <rect x="80" y="196" width="600" height="92" rx="2" fill="#f2f0ff" stroke="#7e5ee8" stroke-width="1"/>
 <rect x="80" y="196" width="5" height="92" rx="0" fill="#7e5ee8" stroke="none" stroke-width="0"/>
 <text x="106" y="236" font-family="Roboto, Arial, sans-serif" font-size="22" font-weight="700" fill="#4b2fb0" text-anchor="start">Utvikler</text>
@@ -65,7 +65,7 @@
 <rect x="120" y="526" width="520" height="76" rx="2" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
 <text x="150" y="572" font-family="Roboto, Arial, sans-serif" font-size="22" font-weight="700" fill="#5e787a" text-anchor="middle">3</text>
 <text x="176" y="560" font-family="Roboto, Arial, sans-serif" font-size="19" font-weight="700" fill="#274247" text-anchor="start">Gi agenten kontekst</text>
-<text x="176" y="586" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#5e787a" text-anchor="start">skriv-agents-md, forbered-repoet</text>
+<text x="176" y="586" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#5e787a" text-anchor="start">skriv-agents-md, ADR0039 (foreslått)</text>
 <polyline points="380.0,602.0 380.0,616.0" fill="none" stroke="#274247" stroke-width="2" stroke-linejoin="round"/>
 <polygon points="380.0,628.0 372.5,612.0 387.5,612.0" fill="#274247"/>
 <rect x="120" y="630" width="520" height="76" rx="2" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
@@ -77,25 +77,25 @@
 <rect x="740" y="196" width="600" height="92" rx="2" fill="#f2f0ff" stroke="#7e5ee8" stroke-width="1" stroke-dasharray="8 6"/>
 <rect x="740" y="196" width="5" height="92" rx="0" fill="#7e5ee8" stroke="none" stroke-width="0"/>
 <text x="766" y="236" font-family="Roboto, Arial, sans-serif" font-size="22" font-weight="700" fill="#4b2fb0" text-anchor="start">Statistiker som koder</text>
-<text x="766" y="268" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#274247" text-anchor="start">Python eller R i Dapla · venter</text>
+<text x="766" y="268" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#274247" text-anchor="start">Dapla · utenfor ADR0038 · i gang nedenfra</text>
 <polyline points="1040.0,290.0 1040.0,304.0" fill="none" stroke="#274247" stroke-width="2" stroke-linejoin="round"/>
 <polygon points="1040.0,316.0 1032.5,300.0 1047.5,300.0" fill="#274247"/>
 <rect x="780" y="318" width="520" height="76" rx="2" fill="#ffffff" stroke="#b9c5c6" stroke-width="1" stroke-dasharray="6 5"/>
 <text x="810" y="364" font-family="Roboto, Arial, sans-serif" font-size="22" font-weight="700" fill="#5e787a" text-anchor="middle">1</text>
-<text x="836" y="352" font-family="Roboto, Arial, sans-serif" font-size="19" font-weight="700" fill="#274247" text-anchor="start">Vis kode, ikke data</text>
-<text x="836" y="378" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#5e787a" text-anchor="start">struktur, ikke verdier</text>
+<text x="836" y="352" font-family="Roboto, Arial, sans-serif" font-size="19" font-weight="700" fill="#274247" text-anchor="start">Lisens via S724</text>
+<text x="836" y="378" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#5e787a" text-anchor="start">ADR0038, for andre enn utviklere</text>
 <polyline points="1040.0,394.0 1040.0,408.0" fill="none" stroke="#274247" stroke-width="2" stroke-linejoin="round"/>
 <polygon points="1040.0,420.0 1032.5,404.0 1047.5,404.0" fill="#274247"/>
 <rect x="780" y="422" width="520" height="76" rx="2" fill="#ffffff" stroke="#b9c5c6" stroke-width="1" stroke-dasharray="6 5"/>
 <text x="810" y="468" font-family="Roboto, Arial, sans-serif" font-size="22" font-weight="700" fill="#5e787a" text-anchor="middle">2</text>
-<text x="836" y="456" font-family="Roboto, Arial, sans-serif" font-size="19" font-weight="700" fill="#274247" text-anchor="start">Forklar og oversett</text>
-<text x="836" y="482" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#5e787a" text-anchor="start">arvet kode, SAS til Python</text>
+<text x="836" y="456" font-family="Roboto, Arial, sans-serif" font-size="19" font-weight="700" fill="#274247" text-anchor="start">AGENTS.md med Boundaries</text>
+<text x="836" y="482" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#5e787a" text-anchor="start">ADR0039 (foreslått), eksempel: ssb-reiseliv</text>
 <polyline points="1040.0,498.0 1040.0,512.0" fill="none" stroke="#274247" stroke-width="2" stroke-linejoin="round"/>
 <polygon points="1040.0,524.0 1032.5,508.0 1047.5,508.0" fill="#274247"/>
 <rect x="780" y="526" width="520" height="76" rx="2" fill="#ffffff" stroke="#b9c5c6" stroke-width="1" stroke-dasharray="6 5"/>
 <text x="810" y="572" font-family="Roboto, Arial, sans-serif" font-size="22" font-weight="700" fill="#5e787a" text-anchor="middle">3</text>
-<text x="836" y="560" font-family="Roboto, Arial, sans-serif" font-size="19" font-weight="700" fill="#274247" text-anchor="start">Tester med syntetiske data</text>
-<text x="836" y="586" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#5e787a" text-anchor="start">så feil blir synlige</text>
+<text x="836" y="560" font-family="Roboto, Arial, sans-serif" font-size="19" font-weight="700" fill="#274247" text-anchor="start">Felles skills</text>
+<text x="836" y="586" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#5e787a" text-anchor="start">ssb-agent-skills, med OpenCode</text>
 <polyline points="1040.0,602.0 1040.0,616.0" fill="none" stroke="#274247" stroke-width="2" stroke-linejoin="round"/>
 <polygon points="1040.0,628.0 1032.5,612.0 1047.5,612.0" fill="#274247"/>
 <rect x="780" y="630" width="520" height="76" rx="2" fill="#ffffff" stroke="#b9c5c6" stroke-width="1" stroke-dasharray="6 5"/>

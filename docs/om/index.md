@@ -23,14 +23,14 @@ Alt innhold ligger i repoet [statisticsnorway/ki-praksis](https://github.com/sta
 1. **Uten GitHub:** si fra til KI-gruppen. Vi legger det inn. <span class="status avklares">Avklares: kanal</span>
 2. **Med GitHub:** lag en pull request. Hver regel skal vise til en kilde, en ADR eller retningslinjene i github-copilot. Innhold uten kilde merkes som forslag.
 
-Felles tilpasninger, som instruksjonsfiler og skills, hører hjemme i [statisticsnorway/github-copilot](https://github.com/statisticsnorway/github-copilot).
+Felles tilpasninger har to hjem. Maler og eksempler hører hjemme i referanserepoet [statisticsnorway/github-copilot](https://github.com/statisticsnorway/github-copilot), som Tech Lead Forum eier. Skills med SSB-kunnskap for statistikkproduksjon hører hjemme i [statisticsnorway/ssb-agent-skills](https://github.com/statisticsnorway/ssb-agent-skills). Se [Bruk felles skills](../repoet/felles-skills.md).
 
 ## Ressurser
 
-[ressurser](https://ki-praksis.intern.ssb.no/praksis/ressurser) <span class="status kp">Fra ki-praksis</span> Lenker, kanaler og fellesskap. Foreslått flyttet hit fra guidebiblioteket, fordi det ikke er en guide.
+[Nyttige ressurser og lenker](https://ki-praksis.intern.ssb.no/praksis/ressurser) <span class="status kp">Fra ki-praksis</span> Regelverket, malene og dokumentasjonen, samlet ett sted. Ligger i kategorien Kom i gang.
 
 ## Om dette forslaget
 
-Dette nettstedet er versjon 2 av ssb-ki-utvikling, et verksted for strukturen i ki-praksis. Det er bygget med MkDocs og publisert på GitHub Pages. Når forslaget er behandlet, flyttes det som vedtas inn i ki-praksis, og dette nettstedet arkiveres. Se [Om forslaget](../forslag/index.md).
+Dette nettstedet er versjon 2.2 av ssb-ki-utvikling, et verksted for strukturen i ki-praksis. Det er bygget med MkDocs og publisert på GitHub Pages. Når forslaget er behandlet, flyttes det som vedtas inn i ki-praksis, og dette nettstedet arkiveres. Se [Om forslaget](../forslag/index.md).
 
 Strukturen er inspirert av [ki-utvikling.nav.no](https://ki-utvikling.nav.no/).

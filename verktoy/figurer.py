@@ -4,7 +4,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from kf import Fig, ramme, boks, C, F_MELLOM, F_TEKST, STIPLET, FORSLAG
 
 UT = os.path.join(os.path.dirname(__file__), "..", "docs", "figurer")
-BUNN = "26.11.2026 · Versjon 2.1, skisse til diskusjon · KI-gruppen, avdeling 700"
+BUNN = "04.12.2026 · Versjon 2.2, skisse til diskusjon · KI-gruppen, avdeling 700"
 
 
 def lagre(f, navn):
@@ -14,49 +14,60 @@ def lagre(f, navn):
 
 # ---------------------------------------------------------------- 0
 def f0():
+    import json
+    G = json.load(open("/tmp/guides.json"))
+    sys.path.insert(0, os.path.dirname(__file__))
+    from guidetabell import ENDRES
     f = Fig()
     ramme(f, "Samlet struktur for ki-praksis",
-          "Guidene fra ki-praksis i rammen fra ssb-ki-utvikling: ni områder i én portal",
+          "Seks kategorier beholdes, én kommer til. Tre nye guider og noen tillegg",
           ["Oversikt", "FORSLAG"], "Slik leser du figuren",
-          [("Guidene er de samme", ["20 av 24 guider flyttes inn", "som de er. Ingen fjernes", "eller skrives om."]),
-           ("Fire guider får tillegg", ["Regler, data, filene agentene", "leser og styrker og", "begrensninger."]),
-           ("Rammen er ny", ["Forside med innganger, områder", "med ingress og figur, og fire", "nye områder."]),
-           ("Statistikere venter", ["Plassen er reservert, så det", "synes at inngangen kommer."])],
-          [("kp", "Fra ki-praksis"), ("endres", "Endres"), ("forslag", "Nytt"), ("uavklart", "Venter")],
+          [("Kategoriene beholdes", ["De seks kategoriene i ki-praksis", "fungerer. Én ny: statistikere."]),
+           ("Ti guider endres", ["Seks bare fordi ADR0039 skal", "vises som foreslått. Det løses", "med én endring i koden."]),
+           ("Tre nye guider", ["Bevisst bruk, felles skills og", "KI-kompetanse."]),
+           ("Noe ligger utenfor", ["Upubliserte tall, eierskap til", "skills og omfanget av ADR0039", "avgjøres av andre."])],
+          [("kp", "Fra ki-praksis"), ("endres", "Endres"), ("forslag", "Nytt"), ("uavklart", "Venter"), ("utenfor", "Utenfor ki-praksis")],
           BUNN)
-    # start
-    f.rect(60, 196, 1340, 84, C["hvit"], C["l3"], 1, 2)
-    f.h(84, 234, "Start", 22, C["lt"])
-    f.text(84, 262, "Forside: hvem er du, hovedregelen, hvor bør du begynne", 16, C["m5"])
-    f.brikke(1240, 222, "Endres", "endres", 14)
-    omr = [
-        ("Regler", "regler", "kp", [("regler-for-ki-bruk", "endres"), ("data-og-personvern", "endres"), ("beskytt-repoet", "kp"),
-                                     ("/verktoy", "endres"), ("/modeller", "kp"), ("endringslogg", "forslag")]),
-        ("Kom i gang", "start + verktoy", "kp", [("kom-i-gang", "kp"), ("oppsett-vs-code", "kp"), ("oppsett-opencode", "kp"),
-                                                 ("andre-klienter", "kp"), ("velg-modell", "kp"), ("spar-kostnader", "kp")]),
-        ("Tilpasning", "oppsett", "kp", [("filer-agentene-leser", "endres"), ("skriv-agents-md", "kp"), ("lag-instruksjonsfiler", "kp"),
-                                          ("lag-promptfiler", "kp"), ("lag-skills", "kp"), ("lag-agenter", "kp"), ("forbered-repoet", "kp")]),
-        ("Praksis", "koding + kvalitet", "kp", [("skriv-presise-prompts", "kp"), ("forsta-eksisterende-kode", "kp"), ("store-endringer", "kp"),
-                                                 ("feilsoking", "kp"), ("verifiser-og-test", "kp"), ("gjennomga-ki-kode", "kp"),
-                                                 ("styrker-og-begrensninger", "endres")]),
-        ("Bevisst bruk", "ny kategori", "forslag", [("grønn og rød sone", "forslag"), ("KI-kompetanse", "forslag")]),
-        ("For statistikere", "ny kategori", "uavklart", [("inngang i Dapla", "uavklart"), ("utkast fra v1", "uavklart")]),
-        ("Nytt og innsikt", "senere", "forslag", [("nyheter", "forslag"), ("måling", "forslag")]),
-        ("Om", "ny side", "forslag", [("KI-gruppen", "forslag"), ("slik bidrar du", "forslag"), ("ordliste", "forslag"), ("ressurser", "kp")]),
-    ]
+    nye = {"regler": [(3, "KI-kompetanse"), (4, "endringslogg")], "koding": [(7, "bevisst-bruk")],
+           "oppsett": [(5.5, "bruk-felles-skills")]}
+    kat = [("start", "Kom i gang", [(0, "forside: for hvem", "endres")]), ("verktoy", "Verktøy og oppsett", [(9, "/verktoy: venter", "endres"), (10, "/modeller", "kp")]),
+           ("regler", "Regler og rammer", []), ("koding", "Skrive kode med KI", []),
+           ("kvalitet", "Kvalitet og gjennomgang", []), ("oppsett", "Gjør repoet klart", [])]
     cw, gap = 320, 20
-    for i, (navn, kat, typ, chips) in enumerate(omr):
+    for i, (cid, navn, ekstra) in enumerate(kat):
         r, c = divmod(i, 4)
         x = 60 + c * (cw + gap)
-        y = 300 if r == 0 else 690
-        h = 370 if r == 0 else 276
-        fi, st, da, tc = {"kp": (C["m1"], C["m5"], None, C["m5"]), "forslag": (C["l1"], C["l3"], FORSLAG, C["lt"]),
-                          "uavklart": (C["hvit"], C["ustrek"], STIPLET, C["gra"])}[typ]
-        f.rect(x, y, cw, h, fi, st, 1, 2, da)
-        f.h(x + 20, y + 38, navn, 21, tc)
-        f.text(x + 20, y + 62, kat, 14, C["gra"])
-        for j, (ch, ct) in enumerate(chips):
-            f.brikke(x + 20, y + 80 + j * 38, ch, ct, 14)
+        y = 196 if r == 0 else 536
+        h = 322 if r == 0 else 450
+        f.rect(x, y, cw, h, C["m1"], C["m5"], 1, 2)
+        f.h(x + 20, y + 36, navn, 20)
+        f.text(x + 20, y + 58, cid, 14, C["gra"])
+        items = [(v["order"], k, "endres" if k in ENDRES else "kp") for k, v in G.items() if v["cat"] == cid]
+        items += [(o, t, "forslag") for o, t in nye.get(cid, [])]
+        items += ekstra
+        for j, (_, t, typ) in enumerate(sorted(items, key=lambda z: z[0])):
+            f.brikke(x + 20, y + 74 + j * 34, t, typ, 14)
+    # statistikere
+    x, y = 60 + 2 * (cw + gap), 536
+    f.rect(x, y, cw, 450, C["l1"], C["l3"], 1, 2, FORSLAG)
+    f.h(x + 20, y + 36, "For statistikere", 20, C["lt"])
+    f.text(x + 20, y + 58, "statistiker, ny kategori", 14, C["gra"])
+    for j, (t, typ) in enumerate([("kategorien", "forslag"), ("utkast fra v1", "uavklart"), ("verktøy i Dapla Lab", "uavklart"), ("lisens via S724", "uavklart")]):
+        f.brikke(x + 20, y + 74 + j * 34, t, typ, 14)
+    # utenfor
+    x = 60 + 3 * (cw + gap)
+    f.rect(x, y, cw, 450, C["ufyll"], C["ustrek"], 1, 2)
+    f.h(x + 20, y + 36, "Utenfor ki-praksis", 20, C["gra"])
+    f.text(x + 20, y + 58, "avgjøres av andre", 14, C["gra"])
+    ut = [("A", "Upubliserte tall", ["github-copilot punkt 6,", "Tech Lead Forum"]),
+          ("B", "Eier av ssb-agent-skills", ["og kriterier for", "å ta inn en skill"]),
+          ("C", "Omfanget av ADR0039", ["alle repoer, eller bare", "applikasjonsutvikling?"]),
+          ("D", "Statistikersporet", ["S724, Tech Lead Forum,", "Sikkerhetssenteret"])]
+    for j, (b, t, l) in enumerate(ut):
+        yy = y + 96 + j * 88
+        f.text(x + 20, yy, b, 18, C["gra"], F_MELLOM, 700)
+        f.h(x + 46, yy, t, 17, C["m5"])
+        f.lines(x + 46, yy + 24, l, 15, C["gra"], lh=20)
     lagre(f, "0-samlet-struktur")
 
 
@@ -64,24 +75,25 @@ def f0():
 def f1():
     f = Fig()
     ramme(f, "Verktøy og datanivå",
-          "Verktøystatusen har kilde i ADR0035 og ADR0038. Datanivåene har ingen kilde ennå",
+          "Verktøystatus og taushetsbelagte data har kilde. Åpent, internt og upubliserte tall er forslag",
           ["Oversikt", "FORSLAG"], "Fire ting å merke seg",
           [("Status har kilde", ["Tillatt, avklares og ikke tillatt", "kommer fra ADR0035, ADR0038", "og verktoy.json."]),
-           ("Ingen ADR dekker data", ["Datanivåene er et forslag.", "KI-gruppen bør be om et", "tillegg i ADR0035."]),
-           ("Taushetsbelagt: nei", ["Ingen tillatte verktøy skal få", "mikrodata eller upubliserte tall."]),
+           ("Taushetsbelagt har kilde", ["Retningslinjene i github-copilot", "og data-og-personvern: ikke", "mikrodata eller personopplysninger."]),
+           ("Upubliserte tall mangler", ["Aggregater før publisering er", "ikke nevnt. Forslag: tillegg i", "retningslinjene punkt 6."]),
            ("Dapla Lab er det åpne", ["Statistikere er utenfor", "ADR0038. Lisens via S724,", "seksjon for dataplattform."])],
-          [("data", "Tillatt"), ("vilkar", "Med vilkår"), ("nei", "Ikke tillatt"), ("uavklart", "Avklares eller venter"), ("forslag", "Forslag uten kilde")],
+          [("data", "Tillatt"), ("vilkar", "Med vilkår"), ("nei", "Ikke tillatt"), ("uavklart", "Avklares eller venter"), ("forslag", "Datanivå uten kilde")],
           BUNN)
     grupper = [("Tillatt", "ADR0038", ["VS Code", "OpenCode", "Zed", "GitHub.com"], "kp"),
                ("Avklares", "tech leads avgjør", ["JetBrains", "Copilot CLI"], "uavklart"),
                ("Venter", "lisens via S724", ["JupyterLab", "RStudio, Positron"], "uavklart"),
                ("Ikke tillatt", "ADR0035", ["private abonnement", "autonome agenter"], "nei")]
     rad = [("Åpent", ["Publisert statistikk,", "åpen kode"]), ("Internt", ["Kode uten data,", "dokumentasjon, metadata"]),
-           ("Taushetsbelagt", ["Mikrodata,", "upubliserte tall"])]
+           ("Taushetsbelagt", ["Mikrodata,", "personopplysninger"]), ("Upubliserte tall", ["Tabeller og aggregater", "før publisering"])]
     V = [[("Ja", "", "ja"), ("?", "avklares", "uavklart"), ("?", "venter", "uavklart"), ("Nei", "", "nei")],
-         [("Med vilkår", "se beskytt-repoet", "vilkar"), ("?", "avklares", "uavklart"), ("?", "venter", "uavklart"), ("Nei", "", "nei")],
-         [("Nei", "", "nei"), ("Nei", "", "nei"), ("?", "kode og data", "uavklart"), ("Nei", "", "nei")]]
-    x0, y0, cw, ch, hh = 300, 196, 270, 196, 196
+         [("Med vilkår", "uten URL-er og hemmeligheter", "vilkar"), ("?", "avklares", "uavklart"), ("?", "venter", "uavklart"), ("Nei", "", "nei")],
+         [("Nei", "", "nei"), ("Nei", "", "nei"), ("?", "kode og data", "uavklart"), ("Nei", "", "nei")],
+         [("Nei", "", "nei"), ("Nei", "", "nei"), ("Nei", "", "nei"), ("Nei", "", "nei")]]
+    x0, y0, cw, ch, hh = 300, 196, 270, 148, 196
     for j, (navn, kilde, verk, typ) in enumerate(grupper):
         x = x0 + j * cw
         if typ == "kp":
@@ -105,8 +117,8 @@ def f1():
     for i, (navn, tx) in enumerate(rad):
         y = y0 + hh + i * ch
         f.rect(60, y + 6, 5, ch - 12, C["g4"], "none", 0, 0)
-        f.h(82, y + 48, navn, 20, C["g4"])
-        f.lines(82, y + 82, tx, 15, C["m5"], lh=21)
+        f.h(82, y + 40, navn, 20, C["g4"])
+        f.lines(82, y + 70, tx, 15, C["m5"], lh=21)
         for j in range(4):
             t, u, typ = V[i][j]
             x = x0 + j * cw
@@ -124,67 +136,19 @@ def f1():
             if u:
                 f.text(cx, cy + 32, u, 15, C["m5"] if typ != "uavklart" else C["gra"], anchor="middle")
     # datanivåene er forslag: lilla stiplet ramme rundt radetikettene
-    f.rect(54, y0 + hh, 232, 3 * ch, "none", C["l3"], 1, 2, FORSLAG)
+    f.rect(54, y0 + hh + 2, 232, 2 * ch - 4, "none", C["l3"], 1, 2, FORSLAG)
+    f.rect(54, y0 + hh + 3 * ch + 2, 232, ch - 4, "none", C["l3"], 1, 2, FORSLAG)
     lagre(f, "1-verktoy-og-datanivaa")
-
-
-# ---------------------------------------------------------------- 7
-def f7():
-    f = Fig()
-    ramme(f, "Hvilke filer leser hvilket verktøy",
-          "Forslag til figur i guiden filer-agentene-leser. Spørsmålstegnene må fylles ut",
-          ["Oversikt", "FORSLAG"], "Hva figuren skal vise",
-          [("AGENTS.md først", ["Den felles filen. Skriv den", "først, så får verktøyene", "samme grunnkontekst."]),
-           ("Resten varierer", ["Instruksjonsfiler, promptfiler", "og skills virker fullt ut bare", "i noen verktøy."]),
-           ("Review er et eget tilfelle", ["GitHub.com leser", "copilot-instructions.md", "ved code review."]),
-           ("Fyll ut spørsmålstegnene", ["Figuren bygger bare på", "verktoy.json. Resten må", "hentes fra guiden."])],
-          [("data", "Leser"), ("vilkar", "Delvis"), ("uavklart", "Ukjent, fylles ut")],
-          "Kilde: verktoy.json i ki-praksis, 11.11.2026 · " + BUNN.split(" · ", 1)[1])
-    filer = [("AGENTS.md", "felles standard"), ("Instruksjonsfiler", "copilot-instructions.md,", "*.instructions.md"),
-             ("Promptfiler", "*.prompt.md"), ("Skills", "SKILL.md")]
-    verk = [("VS Code", "editor"), ("OpenCode", "terminal"), ("Zed", "editor"), ("GitHub.com", "web")]
-    V = [["ja", "ja", "ja", "ja"],
-         ["ja", "?", "?", "?"],
-         ["?", "?", "?", "?"],
-         ["?", ("delvis", "copilot-instructions.md", "ved code review"), "?", "?"]]
-    x0, y0, cw, rh, hh = 300, 196, 270, 170, 116
-    for j, fl in enumerate(filer):
-        x = x0 + j * cw
-        f.rect(x + 6, y0, cw - 12, hh - 14, C["g1"], C["g4"], 1, 2)
-        f.h(x + 24, y0 + 38, fl[0], 20, C["g4"])
-        f.lines(x + 24, y0 + 64, list(fl[1:]), 14, C["m5"], lh=19)
-    for i, (v, t) in enumerate(verk):
-        y = y0 + hh + i * rh
-        f.rect(60, y + 6, 222, rh - 12, C["m1"], C["m5"], 1, 2)
-        f.h(82, y + 56, v, 21)
-        f.text(82, y + 84, t, 15, C["gra"])
-        for j in range(4):
-            c = V[i][j]
-            x = x0 + j * cw
-            cx, cy = x + cw / 2, y + rh / 2
-            if c == "ja":
-                f.rect(x + 6, y + 6, cw - 12, rh - 12, C["g1"], C["g4"], 1, 2)
-                f.text(cx, cy + 9, "Leser", 24, C["g4"], F_MELLOM, 700, "middle")
-            elif isinstance(c, tuple):
-                f.rect(x + 6, y + 6, cw - 12, rh - 12, C["hvit"], C["g4"], 1, 2)
-                f.rect(x + 6, y + 6, 5, rh - 12, C["g4"], "none", 0, 0)
-                f.text(cx, cy - 10, "Delvis", 24, C["g4"], F_MELLOM, 700, "middle")
-                f.text(cx, cy + 20, c[1], 14, C["m5"], anchor="middle")
-                f.text(cx, cy + 40, c[2], 14, C["m5"], anchor="middle")
-            else:
-                f.rect(x + 6, y + 6, cw - 12, rh - 12, C["hvit"], C["ustrek"], 1, 2, STIPLET)
-                f.text(cx, cy + 9, "?", 26, C["gra"], F_MELLOM, 700, "middle")
-    lagre(f, "7-filer-agentene-leser")
 
 
 # ---------------------------------------------------------------- 2
 def f2():
     f = Fig()
     ramme(f, "To innganger, ett felles grunnlag",
-          "Utviklere følger guidene i ki-praksis. Statistikersporet venter, men ender i samme vane",
+          "Utviklere følger guidene i ki-praksis. Statistikere er formelt utenfor, men i gang nedenfra",
           ["Oversikt", "FORSLAG"], "Hvorfor to innganger",
           [("Utviklere: finnes", ["Guidene i ki-praksis dekker", "veien fra tilgang til review.", "ADR0038 gjelder her."]),
-           ("Statistikere: venter", ["I Dapla ligger kode og data", "sammen. Sporet trenger egne", "avklaringer og står på vent."]),
+           ("Statistikere: i gang nedenfra", ["Utenfor ADR0038, men ADR0039,", "referanserepoet og ssb-agent-", "skills peker inn. Må avklares."]),
            ("Samme vane til slutt", ["Begge spor ender i kontroll før", "bruk: forstå, teste, sammenligne."]),
            ("Reglene ligger under", ["Ingen av stegene kan gi mer", "rom enn reglene gir."])],
           [("rolle", "Hvem"), ("flate", "Steg, med guide i ki-praksis"), ("uavklart", "Venter"), ("data", "Felles vane"), ("pil", "Rekkefølge")],
@@ -192,10 +156,10 @@ def f2():
     spor = [
         (80, "Utvikler", "plattform, tjenester, avd. 700",
          [("Kom i gang", "kom-i-gang"), ("Sett opp verktøyet", "oppsett-vs-code, oppsett-opencode"),
-          ("Gi agenten kontekst", "skriv-agents-md, forbered-repoet"), ("Store endringer med plan", "store-endringer")]),
-        (740, "Statistiker som koder", "Python eller R i Dapla · venter",
-         [("Vis kode, ikke data", "struktur, ikke verdier"), ("Forklar og oversett", "arvet kode, SAS til Python"),
-          ("Tester med syntetiske data", "så feil blir synlige"), ("Faglige valg selv", "metode, plausibilitet, prikking")]),
+          ("Gi agenten kontekst", "skriv-agents-md, ADR0039 (foreslått)"), ("Store endringer med plan", "store-endringer")]),
+        (740, "Statistiker som koder", "Dapla · utenfor ADR0038 · i gang nedenfra",
+         [("Lisens via S724", "ADR0038, for andre enn utviklere"), ("AGENTS.md med Boundaries", "ADR0039 (foreslått), eksempel: ssb-reiseliv"),
+          ("Felles skills", "ssb-agent-skills, med OpenCode"), ("Faglige valg selv", "metode, plausibilitet, prikking")]),
     ]
     bw = 600
     for x, navn, under, steg in spor:
@@ -286,47 +250,47 @@ def f3():
 # ---------------------------------------------------------------- 4
 def f4():
     f = Fig()
-    ramme(f, "Fra eget oppsett til felles verktøy",
-          "Tilpasninger modnes hos den enkelte og i teamet før de havner i github-copilot",
-          ["Oversikt", "FORSLAG"], "Slik kommer noe i katalogen",
-          [("Bruk det selv", ["Det som har virket i noen uker,", "er klart for neste steg."]),
-           ("Del i teamet", ["Andre prøver og snubler.", "Rett det de snubler i."]),
-           ("Gjennom porten", ["Ingen data, ingen hemmeligheter,", "en eier, i tråd med reglene.", "Hvem som sier ja, er uavklart."]),
-           ("Status synes", ["Til utprøving, anbefalt eller", "utgått. Katalogen holdes liten."])],
-          [("flate", "Nivå"), ("data", "Tilpasning"), ("rolle", "Eier"), ("mork", "Kontrollpunkt"), ("pil", "Modning")],
+    ramme(f, "To måter å dele på",
+          "Kopier og tilpass fra github-copilot, eller installer og oppdater fra ssb-agent-skills",
+          ["Oversikt", "Diskusjon"], "Hva valget betyr",
+          [("Kopi: teamet eier", ["Teamet tilpasser og eier filen.", "Forbedringer kommer ikke av", "seg selv (ADR0039)."]),
+           ("Installasjon: biblioteket eier", ["Forbedringer kommer med én", "kommando. Men da eier noen", "andre det agenten følger."]),
+           ("Begge kan være riktige", ["Maler passer for kopi. SSB-", "kunnskap, som KLASS, passer", "for installasjon."]),
+           ("Avklar", ["Hva deles hvordan, og hvem", "eier ssb-agent-skills?"])],
+          [("flate", "Kilde"), ("data", "Fil i repoet"), ("rolle", "Eier"), ("uavklart", "Uavklart"), ("pil", "Deling"), ("pilstiplet", "Kommer ikke automatisk")],
           BUNN)
-    typer = ["Instruksjon", "Skill", "Agent", "MCP-server"]
-    kol = [(60, 360, "Personlig", "din egen maskin og dine repoer", "deg"),
-           (470, 360, "Team", "teamets repo", "teamet"),
-           (1000, 380, "github-copilot", "felles for SSB, vist i ki-praksis", "navngitt eier")]
-    for x, w, navn, under, eier in kol:
-        f.rect(x, 196, w, 770, C["m1"], C["m5"], 1, 2)
-        f.h(x + 24, 240, navn, 24)
-        f.text(x + 24, 270, under, 16, C["gra"])
-        for i, t in enumerate(typer):
-            y = 310 + i * 96
-            f.rect(x + 24, y, w - 48, 72, C["g1"], C["g4"], 1, 2)
-            f.text(x + 46, y + 44, t, 18, C["m5"], "Roboto, Arial, sans-serif", 700)
-        f.text(x + 24, 720, "Eier", 15, C["gra"])
-        f.brikke(x + 24, 734, eier, "rolle", 15)
-    f.arrow([(424, 560), (466, 560)], C["m5"], 2)
-    # port
-    px = 868
-    f.rect(px, 196, 92, 770, C["m5"], "none", 0, 2)
-    f.text(px + 46, 250, "Port", 20, C["hvit"], "Roboto, Arial, sans-serif", 700, "middle")
-    sj = ["ingen", "data", "", "ingen", "hemme-", "ligheter", "", "eier", "finnes", "", "følger", "reglene"]
-    f.lines(px + 46, 310, sj, 15, C["hvit"], anchor="middle", lh=22)
-    f.arrow([(834, 560), (866, 560)], C["m5"])
-    f.arrow([(962, 560), (996, 560)], C["m5"])
-    # status
-    y = 800
-    x = 1024
-    f.text(x, y, "Status (forslag)", 15, C["gra"])
-    w1 = f.brikke(x, y + 14, "Til utprøving", "flate", 15)
-    f.arrow([(x + w1 + 4, y + 28), (x + w1 + 28, y + 28)], C["m5"])
-    w2 = f.brikke(x + w1 + 32, y + 14, "Anbefalt", "data", 15)
-    f.brikke(x, y + 60, "Utgått", "uavklart", 15)
-    f.text(x + 100, y + 78, "når den ikke vedlikeholdes", 15, C["gra"])
+    # kilder
+    boks(f, 60, 220, 520, 300, "github-copilot", ["Referanserepo etter ADR0039 (foreslått)", "Retningslinjer, mal for AGENTS.md,", "promptfiler og seks generelle skills"], "flate", size=24, tsize=17, accent=True)
+    f.text(84, 440, "Eier", 15, C["gra"])
+    f.brikke(84, 452, "Tech Lead Forum", "rolle", 15)
+    boks(f, 60, 600, 520, 300, "ssb-agent-skills", ["Felles bibliotek, ingen ADR", "Skills med SSB-kunnskap for", "statistikkproduksjon. Foreløpig ssb-klass"], "flate", size=24, tsize=17, accent=True)
+    f.text(84, 820, "Eier", 15, C["gra"])
+    f.brikke(84, 832, "uavklart", "uavklart", 15)
+    # repo
+    rx, ry, rw, rh = 900, 220, 480, 680
+    f.rect(rx, ry, rw, rh, C["hvit"], C["m5"], 1, 2)
+    f.h(rx + 24, ry + 44, "Teamets repo", 24)
+    filer = [("AGENTS.md", "teamet skriver selv"), (".github/copilot-instructions.md", "kopiert og tilpasset"),
+             (".github/prompts/", "kopiert og tilpasset"), (".github/skills/", "kopiert og tilpasset")]
+    for j, (fn, tx) in enumerate(filer):
+        yy = ry + 80 + j * 82
+        f.rect(rx + 24, yy, rw - 48, 64, C["g1"], C["g4"], 1, 2)
+        f.text(rx + 44, yy + 28, fn, 17, C["m5"], F_MELLOM, 700)
+        f.text(rx + 44, yy + 51, tx, 15, C["gra"])
+    yy = ry + 80 + 4 * 82 + 30
+    f.rect(rx + 24, yy, rw - 48, 64, C["g1"], C["g4"], 1, 2, STIPLET)
+    f.text(rx + 44, yy + 28, "installerte skills", 17, C["m5"], F_MELLOM, 700)
+    f.text(rx + 44, yy + 51, "fra biblioteket, med OpenCode", 15, C["gra"])
+    f.brikke(rx + 24, ry + rh - 66, "teamet eier kopiene", "rolle", 15)
+    # piler
+    f.arrow([(582, 330), (896, 330)])
+    f.text(739, 316, "kopier og tilpass", 16, C["m5"], anchor="middle")
+    f.arrow([(582, 410), (896, 410)], C["gra"], dash=STIPLET)
+    f.text(739, 440, "forbedringer kommer ikke automatisk", 15, C["gra"], anchor="middle")
+    yi = ry + 80 + 4 * 82 + 30 + 32
+    f.arrow([(582, yi), (896, yi)])
+    f.text(739, yi - 38, "installer, og oppdater med", 16, C["m5"], anchor="middle")
+    f.text(739, yi - 14, "gh skill update", 16, C["m5"], anchor="middle")
     lagre(f, "4-katalog")
 
 
@@ -387,12 +351,12 @@ def f6():
     f.text(cx, cy + 44, "struktur i ki-praksis", 16, C["gra"], anchor="middle")
     bw, bh = 330, 150
     rundt = [
-        (cx - 470, 270, "Regler", ["ADR0035, ADR0038,", "github-copilot"], "flate", "pil"),
+        (cx - 470, 270, "Regler", ["ADR0035, ADR0038 og", "ADR0039 (foreslått)"], "flate", "pil"),
         (cx, 250, "Opplæring", ["Copilot-kurs,", "KI for ledere"], "flate", "pil"),
         (cx + 470, 270, "AI Act-kartlegging", ["metodeledelsen,", "risikoklassifisering"], "flate", "pil"),
-        (cx - 470, 890, "Drift og plattform", ["ki-plattform drifter portalen,", "Dapla for statistikersporet"], "flate", "pil"),
+        (cx - 470, 890, "Tech Lead Forum", ["eier github-copilot og", "ADR0038–0039"], "flate", "pil"),
         (cx, 910, "Seksjonene", ["utviklere og statistikere", "som bruker verktøyene"], "rolle", "inn"),
-        (cx + 470, 890, "Lisenser og innkjøp", ["hvem bestemmer", "hvilke verktøy"], "uavklart", "inn"),
+        (cx + 470, 890, "ssb-agent-skills", ["felles skills for", "statistikk, eier uavklart"], "uavklart", "inn"),
     ]
     for x, y, t, l, typ, pil in rundt:
         boks(f, x - bw / 2, y - bh / 2, bw, bh, t, l, typ, size=21, tsize=16)
@@ -410,5 +374,5 @@ def f6():
 
 if __name__ == "__main__":
     os.makedirs(UT, exist_ok=True)
-    for fn in sys.argv[1:] or ["f0", "f1", "f2", "f3", "f4", "f5", "f6", "f7"]:
+    for fn in sys.argv[1:] or ["f0", "f1", "f2", "f3", "f4", "f5", "f6"]:
         globals()[fn]()

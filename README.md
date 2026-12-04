@@ -1,6 +1,6 @@
 # KI-utvikling i SSB
 
-**Versjon 2.1.** Forslag til samlet struktur for [ki-praksis](https://github.com/statisticsnorway/ki-praksis): guidene derfra plassert i rammen fra dette nettstedet (innganger, områder, oversiktsfigurer, bevisst bruk). Laget som diskusjonsgrunnlag for KI-gruppen i avdeling 700. Ingenting her er vedtatt, og målet er at det som vedtas flyttes inn i ki-praksis.
+**Versjon 2.2.** Forslag til samlet struktur for [ki-praksis](https://github.com/statisticsnorway/ki-praksis): guidene derfra plassert i rammen fra dette nettstedet (innganger, områder, oversiktsfigurer, bevisst bruk). Laget som diskusjonsgrunnlag for KI-gruppen i avdeling 700. Ingenting her er vedtatt, og målet er at det som vedtas flyttes inn i ki-praksis.
 
 Versjon 1 ligger under taggen `v1`.
 
@@ -12,18 +12,19 @@ Bygget med [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) og pu
 docs/
   index.md               forside
   forslag/               om forslaget, samlet struktur, endringer i ki-praksis
-  regler/                verktøy og datanivå, data og taushetsplikt, endringslogg
-  kom-i-gang/            områdeside med guidene fra ki-praksis
-  tilpasning/            områdeside, filer agentene leser (figur 7)
-  praksis/               områdeside med guidene fra ki-praksis
-  bevisst-bruk/          grønn og rød sone, KI-kompetanse (nytt)
-  statistikere/          venter, med utkastet fra v1
-  innsikt/               måling, nyheter
-  om/                    gruppen, slik bidrar du, ordliste
+  kom-i-gang/            kategorien start
+  verktoy/               kategorien verktoy, verktøy og datanivå
+  regler/                kategorien regler, data og taushetsplikt, KI-kompetanse, endringslogg
+  koding/                kategorien koding, bevisst bruk (ny guide)
+  kvalitet/              kategorien kvalitet
+  repoet/                kategorien oppsett, bruk felles skills (ny guide)
+  statistikere/          ny kategori, med utkastet fra v1
+  om/                    gruppen, innsikt (senere), ordliste
   figurer/               oversiktsfigurer (SVG, 1920 x 1080)
 verktoy/
   kf.py                  byggeklosser for konseptfigurer
   figurer.py             tegner figurene: python3 verktoy/figurer.py
+  guidetabell.py         lager tabellene over guidene i ki-praksis (krever guides.json fra ki-praksis)
 ```
 
 ## Lokalt

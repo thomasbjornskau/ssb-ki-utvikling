@@ -1,38 +1,41 @@
 # Om forslaget
 
-<p class="ingress">SSB har nå to forsøk på det samme. ki-praksis har guidene, forankringen og driften. ssb-ki-utvikling har rammen: innganger, områder og oversikt. Denne versjonen viser hvordan de kan bli én portal, og hva som må endres i ki-praksis for å komme dit.</p>
+<p class="ingress">ki-praksis er portalen for KI i utvikling i SSB. Den har guidene, kildene og driften. Dette nettstedet er et verksted som viser hva som kan legges til eller endres der. Versjon 2.2 bygger på alt materialet, ikke bare på README og filnavn.</p>
 
-!!! warning "Versjon 2, skisse til diskusjon"
-    Dette er et forslag fra KI-gruppen, ikke en ny portal. Målet er at alt innhold til slutt ligger i ki-praksis på `ki-praksis.intern.ssb.no`. Dette nettstedet er et verksted for å vise strukturen før noe bygges der.
+!!! warning "Versjon 2.2, skisse til diskusjon"
+    Målet er at det som vedtas, legges inn i ki-praksis på `ki-praksis.intern.ssb.no`, og at dette nettstedet arkiveres.
 
-## Hvorfor de to hører sammen
+## Hva vi har lest
 
-Begge bygger på Navs nettsted [ki-utvikling.nav.no](https://ki-utvikling.nav.no/), men på hvert sitt nivå. ki-praksis følger Navs seksjon *Praksis*: et bibliotek med guider, søk og kort. ssb-ki-utvikling fulgte toppnivået: kom i gang, regler, tilpasning og innsikt. Hver for seg mangler de det den andre har. Sammen blir de hele modellen.
-
-| | ki-praksis | ssb-ki-utvikling |
+| Kilde | Hva | Status |
 |---|---|---|
-| Styrke | 24 guider, forankret i ADR-er, driftet på intranettet | Innganger etter målgruppe, områder, oversiktsfigurer, bevisst bruk |
-| Svakhet | Lite orientering: hvor begynner jeg, og hvordan henger det sammen? | Ingen forankring, feil verktøyliste i versjon 1, ligger utenfor intranettet |
-| Rolle i forslaget | Portalen og innholdet | Rammen og de nye delene |
+| ki-praksis | Koden, forsiden og alle 24 guidene | Driftes av teamet ki-plattform |
+| ADR0035 | Retningslinjer for sikker koding | Akseptert |
+| ADR0038 | Bruk av agentiske kodeverktøy i applikasjonsutvikling | Akseptert |
+| ADR0039 | Standardiserte agentinstruksjonsfiler i repoer | **Foreslått** |
+| github-copilot | Referanserepoet: retningslinjer, mal og eksempler | Eies av Tech Lead Forum |
+| ssb-agent-skills | Felles bibliotek med skills for statistikkproduksjon | Eier uavklart |
+
+## Hovedfunnene
+
+1. **ki-praksis er godt forankret.** Reglene har kilder, og guidene dekker mer enn vi trodde i versjon 2.1. Det meste vi foreslo da, er allerede løst.
+2. **ADR0039 omtales som vedtatt, men er et forslag.** Det kan rettes med én endring i koden.
+3. **Ett hull om data: upubliserte tall.** Mikrodata og personopplysninger er dekket. Aggregerte tall før publisering er det ikke.
+4. **Statistikerne er formelt utenfor, men i praksis i gang**, fra tre kanter: ADR0039, eksempelet i referanserepoet og ssb-agent-skills.
+5. **To måter å dele på**: kopiere fra github-copilot, eller installere fra ssb-agent-skills. Begge kan være riktige, men det må sies hva som deles hvordan.
 
 ## Slik leser du merkene
 
-Hver side og hver guide i forslaget har én av fire merker:
-
 | Merke | Betyr |
 |---|---|
-| <span class="status kp">Fra ki-praksis</span> | Finnes i ki-praksis og flyttes inn som den er |
-| <span class="status endres">Endres</span> | Finnes i ki-praksis, men vi foreslår et tillegg eller en endring |
-| <span class="status nytt">Nytt</span> | Finnes ikke i ki-praksis. Kommer fra ssb-ki-utvikling |
-| <span class="status venter">Venter</span> | Plassen er reservert, men innholdet venter på en avklaring |
+| <span class="status kp">Fra ki-praksis</span> | Finnes i ki-praksis, ingen endring foreslått |
+| <span class="status endres">Endres</span> | Finnes i ki-praksis, med et forslag til tillegg eller endring |
+| <span class="status nytt">Nytt</span> | Finnes ikke i ki-praksis |
+| <span class="status venter">Venter</span> | Plassen er foreslått, men innholdet venter på en avklaring |
 
-Lenker til guidene i ki-praksis virker bare på SSBs interne nett.
-
-## Det vi bygger på
-
-Plasseringen av guidene bygger på filnavnene i `content/guides/`, verktøylisten i `content/data/verktoy.json` og README-en i ki-praksis, slik de var 25.11.2026. Reglene bygger på ADR0035 og ADR0038, som er lest. Selve guidene er ikke lest ennå. Når de er lest, kan noen av forslagene vise seg å være overflødige.
+Lenker til ki-praksis virker bare på SSBs interne nett.
 
 ## Videre
 
-- [Samlet struktur](struktur.md): alle sider og guider på sin plass.
-- [Endringer i ki-praksis](endringer.md): de konkrete endringene, i prioritert rekkefølge.
+- [Samlet struktur](struktur.md): kategoriene, guidene og hva som endres.
+- [Endringer i ki-praksis](endringer.md): sju endringer i portalen og fire saker utenfor.

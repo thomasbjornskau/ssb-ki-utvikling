@@ -1,5 +1,5 @@
-site_name: KI-utvikling i SSB · forslag v2.1
-site_description: Versjon 2. Forslag til samlet struktur for ki-praksis og ssb-ki-utvikling. Skisse fra KI-gruppen i avdeling 700.
+site_name: KI-utvikling i SSB · forslag v2.2
+site_description: Versjon 2.2. Forslag til endringer i ki-praksis. Skisse fra KI-gruppen i avdeling 700.
 # site_url: https://thomasbjornskau.github.io/ssb-ki-utvikling/
 # repo_url: https://github.com/thomasbjornskau/ssb-ki-utvikling
 # repo_name: ssb-ki-utvikling
@@ -56,30 +56,29 @@ nav:
       - forslag/index.md
       - Samlet struktur: forslag/struktur.md
       - Endringer i ki-praksis: forslag/endringer.md
-  - Regler:
-      - regler/index.md
-      - Verktøy og datanivå: regler/verktoy.md
-      - Data og taushetsplikt: regler/data.md
-      - Endringslogg: regler/endringslogg.md
   - Kom i gang:
       - kom-i-gang/index.md
-  - Tilpasning:
-      - tilpasning/index.md
-      - Filer agentene leser: tilpasning/filer.md
-  - Praksis:
-      - praksis/index.md
-  - Bevisst bruk:
-      - bevisst-bruk/index.md
-      - Grønn og rød sone: bevisst-bruk/soner.md
-      - KI-kompetanse: bevisst-bruk/kompetanse.md
+  - Verktøy og oppsett:
+      - verktoy/index.md
+      - Verktøy og datanivå: verktoy/datanivaa.md
+  - Regler og rammer:
+      - regler/index.md
+      - Data og taushetsplikt: regler/data.md
+      - KI-kompetanse: regler/kompetanse.md
+      - Endringslogg: regler/endringslogg.md
+  - Skrive kode med KI:
+      - koding/index.md
+      - Bevisst bruk: koding/bevisst-bruk.md
+  - Kvalitet og gjennomgang:
+      - kvalitet/index.md
+  - Gjør repoet klart for agenter:
+      - repoet/index.md
+      - Bruk felles skills: repoet/felles-skills.md
   - For statistikere:
       - statistikere/index.md
       - Utkast til inngang: statistikere/utkast.md
-  - Nytt og innsikt:
-      - innsikt/index.md
-      - Hva vi måler: innsikt/maling.md
-      - Nyheter: innsikt/nyheter.md
   - Om:
       - om/index.md
+      - Innsikt (senere): om/innsikt.md
       - Ordliste: om/ordliste.md
       - Figurer: figurer.md

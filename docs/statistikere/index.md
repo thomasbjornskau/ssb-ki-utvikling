@@ -1,22 +1,36 @@
 # For statistikere
 
-<p class="ingress">De fleste som skriver kode i SSB, er statistikere. De koder i Dapla Lab, ofte i notebooks, tett på dataene. Reglene og guidene i resten av portalen er skrevet for applikasjonsutvikling. Dette området skal bli inngangen for statistikerne.</p>
+<span class="status nytt">Nytt</span> Forslag til ny kategori i ki-praksis: `statistiker`.
 
-!!! info "Venter"
-    <span class="status venter">Venter</span> Statistikersporet er satt på vent i KI-gruppen. Området er reservert, så det synes at det kommer. Til da: les [Regler](../regler/index.md) og [Data og taushetsplikt](../regler/data.md) før du bruker KI-verktøy på kode i Dapla.
+<p class="ingress">De fleste som skriver kode i SSB, er statistikere. Formelt står de utenfor reglene for KI-kodeverktøy. I praksis er arbeidet i gang fra tre kanter. Denne kategorien skal gjøre det synlig, og samle det som gjelder kode i statistikkproduksjonen.</p>
 
-## Hva sporet venter på
+## Formelt utenfor, i praksis i gang
 
-- **Hvilke verktøy som er tillatt i Dapla Lab.** ADR0038 gjelder utviklere på ekspertteam med tech lead, og nevner ikke JupyterLab, RStudio eller Positron. Se [Verktøy og datanivå](../regler/verktoy.md).
-- **Hvem som avgjør.** ADR0038 sier at andre som trenger lisens, skal kontakte leveranseansvarlig: seksjonslederen i S724, seksjon for dataplattform. Det gjør S724 til den naturlige eieren av spørsmålet, og sannsynligvis av sporet.
-- **Om plattformen må vurderes på nytt.** ADR0038 valgte bort Google Vertex AI. Dapla kjører på Google Cloud. KI i Dapla kan derfor kreve en egen vurdering.
-- **Hvordan data holdes unna agentene** når kode og data ligger i samme miljø.
-- **Hvem som eier innholdet.** Sannsynligvis S724 sammen med noen fra statistikkproduksjonen, ikke bare utviklerne.
+**ADR0038 holder statistikerne utenfor.** Den gjelder utviklere på ekspertteam med en tech lead, som utvikler applikasjoner lokalt. Andre som trenger lisens, skal kontakte leveranseansvarlig: seksjonslederen i S724, seksjon for dataplattform.
 
-## Det som allerede finnes som utkast
+Men tre ting peker den andre veien:
 
-Fra versjon 1 av ssb-ki-utvikling finnes et [utkast til inngang](utkast.md): den viktigste regelen, fem ting KI er god til, tre ting den ikke skal gjøre, et eksempel og kontroll av tall. Utkastet er ikke forankret, men kan brukes som utgangspunkt når sporet starter.
+1. **ADR0039 gjelder alle repoer i SSB der teamet bruker KI-kodeagenter**, ikke bare applikasjonsutvikling. Et statistikkteam som bruker agenter, skal etter forslaget ha en `AGENTS.md`. ADR-en er foreslått, ikke vedtatt.
+2. **Referanserepoet er laget med statistikk som eksempel.** Den utfylte `AGENTS.md` i github-copilot gjelder `ssb-reiseliv`, overnattingsstatistikken, med fortrolige mikrodata om foretak. Promptfilene forklarer SAS og R, og lager valideringsregler for innkommende data.
+3. **ssb-agent-skills er et felles bibliotek med skills for statistikkproduksjon**, installert for OpenCode. Den første skillen, `ssb-klass`, lærer agenten å bruke KLASS.
 
-## Hva som kan gjenbrukes
+Det formelle har ikke tatt igjen praksis. Det er ikke et problem i seg selv, men noen må ta stilling før det blir det.
 
-Mye av ki-praksis gjelder statistikere også: *skriv-presise-prompts*, *forsta-eksisterende-kode*, *verifiser-og-test* og *styrker-og-begrensninger*. Inngangen for statistikere bør lenke dit, ikke skrive det på nytt. Det nye er det som gjelder data, notebooks og faglige valg.
+## Spørsmål KI-gruppen bør få avklart
+
+| Spørsmål | Hvem kan svare |
+|---|---|
+| Får statistikere lisens, og på hvilke vilkår? | S724, seksjon for dataplattform (ADR0038) |
+| Hvilke verktøy er tillatt i Dapla Lab: OpenCode, VS Code, JupyterLab, RStudio? | Tech Lead Forum og S724 |
+| Gjelder ADR0039 for repoer i statistikkproduksjonen? Beslutningen sier «alle repoer», konteksten sier applikasjonsutvikling | Tech Lead Forum, før ADR-en vedtas |
+| Hvordan holdes data unna agentene når kode og data ligger i samme miljø? | Sikkerhetssenteret og S724 |
+| Hvem eier ssb-agent-skills, og hva skal til for at en skill tas inn? | KI-gruppen kan foreslå |
+| Krever KI i Dapla en egen vurdering? ADR0038 valgte bort Vertex AI, og Dapla kjører på Google Cloud | S724 |
+
+## Det som allerede gjelder
+
+Mye i ki-praksis gjelder statistikere like godt som utviklere: *Skriv presise prompts*, *Forstå eksisterende og eldre kode*, *Test og verifiser* og *Data, hemmeligheter og personvern*. Kategorien bør lenke dit, ikke skrive det på nytt. Det nye er det som gjelder notebooks, data i samme miljø og faglige valg.
+
+## Utkast
+
+Fra versjon 1 finnes et [utkast til inngang for statistikere](utkast.md): vis kode og struktur, aldri data; fem ting KI er god til; tre ting den ikke skal gjøre; et eksempel; og kontroll av tall. Utkastet er ikke forankret, men kan brukes når kategorien skal fylles.

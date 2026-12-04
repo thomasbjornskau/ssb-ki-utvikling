@@ -1,29 +1,23 @@
 # Kom i gang
 
-<p class="ingress">Fra lisens til første nyttige svar. Her setter du opp verktøyet, velger modell og lærer hva det koster. Er du ny, begynn med kom-i-gang-guiden og følg stegene i rekkefølge.</p>
+<p class="ingress">Fra lisens til første økt med en KI-agent. Kategorien heter <code>start</code> i ki-praksis, og forsiden viser de samme fem stegene: få lisens, velg verktøy, sett opp klienten trygt, gjør repoet klart, og kjenn reglene.</p>
 
 <figure class="figur" id="figur-2" markdown="span">
-  [![To innganger, ett felles grunnlag. Utviklere starter med guidene i ki-praksis, statistikersporet venter](../figurer/2-kom-i-gang.svg){ loading=lazy }](../figurer/2-kom-i-gang.svg)
-  <figcaption>Figur 2. To innganger, ett felles grunnlag · <a href="../figurer/2-kom-i-gang.svg" download>Last ned SVG</a></figcaption>
+  [![To innganger. Utviklere følger guidene i ki-praksis. Statistikere er utenfor ADR0038, men i gang nedenfra](../figurer/2-kom-i-gang.svg){ loading=lazy }](../figurer/2-kom-i-gang.svg)
+  <figcaption>Figur 2. To innganger · <a href="../figurer/2-kom-i-gang.svg" download>Last ned SVG</a></figcaption>
 </figure>
 
-## Innhold i området
+## Guidene
 
-| Guide | Merke | Hva du finner |
+| Guide | Merke | Hva den handler om |
 |---|---|---|
-| [kom-i-gang](https://ki-praksis.intern.ssb.no/praksis/kom-i-gang) | <span class="status kp">Fra ki-praksis</span> | Fra tilgang til første oppgave |
-| [oppsett-vs-code](https://ki-praksis.intern.ssb.no/praksis/oppsett-vs-code) | <span class="status kp">Fra ki-praksis</span> | Copilot Chat og agentmodus i VS Code |
-| [oppsett-opencode](https://ki-praksis.intern.ssb.no/praksis/oppsett-opencode) | <span class="status kp">Fra ki-praksis</span> | Agent i terminalen |
-| [andre-klienter](https://ki-praksis.intern.ssb.no/praksis/andre-klienter) | <span class="status kp">Fra ki-praksis</span> | Zed, GitHub.com, og verktøy som er til avklaring |
-| [velg-modell](https://ki-praksis.intern.ssb.no/praksis/velg-modell) | <span class="status kp">Fra ki-praksis</span> | Hvilken modell til hvilken oppgave |
-| [spar-kostnader](https://ki-praksis.intern.ssb.no/praksis/spar-kostnader) | <span class="status kp">Fra ki-praksis</span> | Hva bruken koster, og hvordan holde den nede |
+| [Kom i gang med Copilot i SSB](https://ki-praksis.intern.ssb.no/praksis/kom-i-gang) | <span class="status endres">Endres</span> | Fra lisens til første oppgave med en agent, i fem steg. **Forslag:** ADR0039 vises som foreslått. |
+| [Nyttige ressurser og lenker](https://ki-praksis.intern.ssb.no/praksis/ressurser) | <span class="status kp">Fra ki-praksis</span> | Regelverket, malene og dokumentasjonen du trenger, samlet ett sted. |
 
-## To innganger
+<small>Titler og beskrivelser er hentet fra guidene i ki-praksis (desember 2026). Lenkene virker bare på SSBs interne nett.</small>
 
-I dag er kom i gang skrevet for utviklere. Det er riktig, fordi ADR0038 gjelder applikasjonsutvikling. Statistikere som koder i Dapla, får sin egen inngang når statistikersporet starter. Se [For statistikere](../statistikere/index.md).
+## Hvem stegene er for
 
-<span class="status endres">Endres</span> Forslaget er at området sier dette tydelig øverst, så en statistiker ikke følger utviklerstegene og tror de gjelder i Dapla Lab.
+Alle fem stegene forutsetter at du er utvikler på et ekspertteam med tech lead. Det er riktig etter ADR0038. Men forsiden sier det bare indirekte, i steg 1.
 
-## Etter oppsettet
-
-Når verktøyet virker, er neste steg å gi det kontekst. Se [Tilpasning](../tilpasning/index.md).
+<span class="status endres">Endres</span> Forslag: én linje øverst på forsiden om hvem portalen er for, og en lenke til [For statistikere](../statistikere/index.md) for dem som skriver kode i statistikkproduksjonen.

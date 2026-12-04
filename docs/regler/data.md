@@ -1,37 +1,44 @@
 # Data og taushetsplikt
 
-<p class="ingress">SSB får opplysninger om personer og foretak fordi vi lover å beskytte dem. Det løftet gjelder også når vi bruker KI. Denne siden deler dataene våre i tre nivåer, så det blir enklere å vite hva som kan gå hvor.</p>
+<span class="status endres">Endres</span> Forslag til tillegg i guiden [Data, hemmeligheter og personvern](https://ki-praksis.intern.ssb.no/praksis/data-og-personvern), og i punkt 6 i [retningslinjene i github-copilot](https://github.com/statisticsnorway/github-copilot/blob/main/guidelines.md).
 
-<span class="status endres">Endres</span> Forslag til tillegg i guiden [data-og-personvern](https://ki-praksis.intern.ssb.no/praksis/data-og-personvern) i ki-praksis. Guiden er ikke lest ennå, så noe av dette kan stå der allerede.
+<p class="ingress">SSB får opplysninger om personer og foretak fordi vi lover å beskytte dem. Vi lover også at alle får tallene samtidig. Reglene for KI dekker det første godt. Det andre er ikke nevnt.</p>
 
-!!! danger "Ingen ADR dekker dette"
-    Verken ADR0035 eller ADR0038 sier noe om hvilke data som kan gå inn i KI-verktøyene. Denne siden er derfor et forslag, både til guiden og til et tillegg i ADR0035. Se [Regler](index.md#det-som-mangler-data).
+## Det som allerede er dekket
 
-!!! warning "Forslag"
-    Inndelingen er gruppens forslag til en praktisk tommelfingerregel. Den erstatter ikke SSBs informasjonsklassifisering eller statistikklovens regler, og må stemmes av med sikkerhet og personvernombud. Etter kildekravet i ki-praksis står den som forslag til den har en kilde. <span class="status avklares">Avklares</span>
+Guiden i ki-praksis og retningslinjene i github-copilot sier sammen:
 
-## Tre nivåer
+- Lim aldri inn mikrodata, fødselsnumre eller utdrag av ekte datasett i en prompt.
+- Gi aldri agenten passord, tokens, nøkler, tilkoblingsstrenger eller interne URL-er.
+- Pek aldri agenten mot produksjonsdata uten at et menneske har gått gjennom det først.
+- Merk mapper med ekte data i en egen **Boundaries**-seksjon øverst i `AGENTS.md`.
+- Skjerm filer med Content Exclusion på GitHub. (`.copilotignore` finnes ikke.)
+- Det som aldri skal skje, håndheves i GitHub, ikke bare i en instruksjonsfil.
 
-| Nivå | Eksempler | KI-verktøy |
-|---|---|---|
-| **Åpent** | Publisert statistikk, statistikkbanken, åpen kode på GitHub, offentlige dokumenter | Alle tillatte verktøy |
-| **Internt** | Intern dokumentasjon, kode i interne repo uten data, møtenotater, metadata og variabelbeskrivelser | Tillatte verktøy, med reglene i *beskytt-repoet* |
-| **Taushetsbelagt** | Mikrodata, opplysninger om enkeltpersoner og enkeltforetak, upubliserte tall, prikket informasjon før prikking | Ingen. Om det skal finnes en egen løsning, er uavklart |
+Eksempelet i github-copilot, `ssb-reiseliv`, viser hvordan dette ser ut i et statistikkrepo med fortrolige mikrodata om foretak. Det er et godt eksempel.
 
-## Upubliserte tall er et eget problem
+## Det som mangler: upubliserte tall
 
-Statistikk som ikke er publisert, er ikke bare et personvernspørsmål. Den er markedssensitiv, og den er omfattet av løftet om lik tilgang ved publisering. Et KI-verktøy som får se tallene før publisering, er et brudd på det løftet. Det gjelder også om tallene er aggregerte og ikke sier noe om enkeltpersoner.
+Et tall som ikke er publisert, er ofte et aggregat. Det sier ingenting om enkeltpersoner eller enkeltforetak, og faller derfor utenfor «personopplysninger» og «mikrodata». Likevel skal det ikke ut før publisering. Det er markedssensitivt, og vi har lovet lik tilgang.
 
-Tommelfingerregelen er enkel: **før publisering er alle tall taushetsbelagte**, uansett aggregeringsnivå.
+En utvikler som feilsøker en tabellproduksjon, eller en statistiker som ber agenten forklare et avvik, kan lett lime inn et utdrag av en ferdig tabell før den er publisert. Ingen av reglene i dag sier at det er galt.
 
-## Slik jobber du uten å dele data
+**Forslag til regel:** Før publisering er alle tall fortrolige, uansett aggregeringsnivå.
 
-- **Vis strukturen, ikke innholdet.** Kolonnenavn, datatyper og antall rader holder ofte for at KI skal hjelpe.
-- **Lag syntetiske data.** Be KI lage et testdatasett med samme struktur. Da har du også noe å skrive tester mot.
-- **Hent metadata, ikke data.** Variabeldefinisjoner fra metadatasystemene er som regel åpne eller interne.
-- **Hold notebooks rene.** En notebook som er delt med KI, tar med seg output. Tøm output før du ber om hjelp med en notebook.
-- **Hold data utenfor det agenten leser.** Se [beskytt-repoet](https://ki-praksis.intern.ssb.no/praksis/beskytt-repoet). Hvordan dette gjøres i Dapla Lab, venter på statistikersporet. <span class="status venter">Venter</span>
+## Forslag til tekst
+
+**I retningslinjene i github-copilot, punkt 6** (på engelsk, som resten av dokumentet):
+
+> - Treat unpublished statistics as confidential, at every level of aggregation. Tables, totals and figures that have not yet been released must not be pasted into prompts or committed to the repo, even when they contain no personal data.
+
+**I *Data, hemmeligheter og personvern*, under «Det du aldri skal gi til agenten»:**
+
+> - Tall som ikke er publisert ennå, også når de er aggregerte og ikke inneholder personopplysninger. Før publisering er alle tall fortrolige.
+
+## Hvem som bestemmer
+
+Retningslinjene eies av Tech Lead Forum, som også eier ADR0039. Et tillegg der er en kortere vei enn en ny ADR. Om Tech Lead Forum mener regelen hører hjemme i en ADR, er ADR0039 det naturlige stedet, siden den ennå er et forslag.
 
 ## Hvis noe har gått galt
 
-Har du limt inn noe du ikke skulle, si fra med det samme. Det er bedre å melde et avvik som viser seg å være ufarlig, enn å la være. Bruk vanlig avviksrutine. <span class="status avklares">Avklares: lenke til avviksrutine</span>
+Har du limt inn noe du ikke skulle, si fra med det samme. Det er bedre å melde et avvik som viser seg å være ufarlig, enn å la være. <span class="status avklares">Avklares: lenke til avviksrutine</span>

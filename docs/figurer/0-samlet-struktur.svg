@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
 <rect x="0" y="0" width="1920" height="1080" fill="#ffffff"/>
 <text x="60" y="92" font-family="Roboto Condensed, Arial Narrow, Arial, sans-serif" font-size="46" font-weight="700" fill="#274247" text-anchor="start">Samlet struktur for ki-praksis</text>
-<text x="60" y="136" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="24" font-weight="400" fill="#5e787a" text-anchor="start">Guidene fra ki-praksis i rammen fra ssb-ki-utvikling: ni områder i én portal</text>
+<text x="60" y="136" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="24" font-weight="400" fill="#5e787a" text-anchor="start">Seks kategorier beholdes, én kommer til. Tre nye guider og noen tillegg</text>
 <rect x="1760.6" y="64" width="99.39999999999999" height="34" rx="17" fill="#f2f0ff" stroke="#7e5ee8" stroke-width="1" stroke-dasharray="8 6"/>
 <text x="1810.3" y="87" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#4b2fb0" text-anchor="middle">FORSLAG</text>
 <rect x="1641.0" y="64" width="109.6" height="34" rx="17" fill="#ffffff" stroke="#274247" stroke-width="1"/>
@@ -12,27 +12,26 @@
 <text x="1468" y="232" font-family="Roboto, Arial, sans-serif" font-size="22" font-weight="700" fill="#274247" text-anchor="start">Slik leser du figuren</text>
 <circle cx="1484" cy="283" r="17" fill="#274247"/>
 <text x="1484" y="289" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
-<text x="1514" y="290" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#274247" text-anchor="start">Guidene er de samme</text>
-<text x="1514" y="318" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">20 av 24 guider flyttes inn</text>
-<text x="1514" y="342" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">som de er. Ingen fjernes</text>
-<text x="1514" y="366" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">eller skrives om.</text>
-<circle cx="1484" cy="409" r="17" fill="#274247"/>
-<text x="1484" y="415" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
-<text x="1514" y="416" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#274247" text-anchor="start">Fire guider får tillegg</text>
-<text x="1514" y="444" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">Regler, data, filene agentene</text>
-<text x="1514" y="468" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">leser og styrker og</text>
-<text x="1514" y="492" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">begrensninger.</text>
-<circle cx="1484" cy="535" r="17" fill="#274247"/>
-<text x="1484" y="541" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
-<text x="1514" y="542" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#274247" text-anchor="start">Rammen er ny</text>
-<text x="1514" y="570" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">Forside med innganger, områder</text>
-<text x="1514" y="594" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">med ingress og figur, og fire</text>
-<text x="1514" y="618" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">nye områder.</text>
-<circle cx="1484" cy="661" r="17" fill="#274247"/>
-<text x="1484" y="667" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
-<text x="1514" y="668" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#274247" text-anchor="start">Statistikere venter</text>
-<text x="1514" y="696" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">Plassen er reservert, så det</text>
-<text x="1514" y="720" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">synes at inngangen kommer.</text>
+<text x="1514" y="290" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#274247" text-anchor="start">Kategoriene beholdes</text>
+<text x="1514" y="318" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">De seks kategoriene i ki-praksis</text>
+<text x="1514" y="342" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">fungerer. Én ny: statistikere.</text>
+<circle cx="1484" cy="385" r="17" fill="#274247"/>
+<text x="1484" y="391" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="1514" y="392" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#274247" text-anchor="start">Ti guider endres</text>
+<text x="1514" y="420" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">Seks bare fordi ADR0039 skal</text>
+<text x="1514" y="444" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">vises som foreslått. Det løses</text>
+<text x="1514" y="468" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">med én endring i koden.</text>
+<circle cx="1484" cy="511" r="17" fill="#274247"/>
+<text x="1484" y="517" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="1514" y="518" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#274247" text-anchor="start">Tre nye guider</text>
+<text x="1514" y="546" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">Bevisst bruk, felles skills og</text>
+<text x="1514" y="570" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">KI-kompetanse.</text>
+<circle cx="1484" cy="613" r="17" fill="#274247"/>
+<text x="1484" y="619" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="1514" y="620" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#274247" text-anchor="start">Noe ligger utenfor</text>
+<text x="1514" y="648" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">Upubliserte tall, eierskap til</text>
+<text x="1514" y="672" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">skills og omfanget av ADR0039</text>
+<text x="1514" y="696" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#274247" text-anchor="start">avgjøres av andre.</text>
 <rect x="60" y="1027" width="26" height="22" rx="2" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
 <text x="96" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#274247" text-anchor="start">Fra ki-praksis</text>
 <rect x="247.60000000000002" y="1027" width="26" height="22" rx="2" fill="#ffffff" stroke="#7e5ee8" stroke-width="1"/>
@@ -41,106 +40,117 @@
 <text x="404.0" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#274247" text-anchor="start">Nytt</text>
 <rect x="471.6" y="1027" width="26" height="22" rx="2" fill="#ffffff" stroke="#b9c5c6" stroke-width="1" stroke-dasharray="6 5"/>
 <text x="507.6" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#274247" text-anchor="start">Venter</text>
-<text x="1860" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="end">26.11.2026 · Versjon 2.1, skisse til diskusjon · KI-gruppen, avdeling 700</text>
-<rect x="60" y="196" width="1340" height="84" rx="2" fill="#ffffff" stroke="#7e5ee8" stroke-width="1"/>
-<text x="84" y="234" font-family="Roboto, Arial, sans-serif" font-size="22" font-weight="700" fill="#4b2fb0" text-anchor="start">Start</text>
-<text x="84" y="262" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#274247" text-anchor="start">Forside: hvem er du, hovedregelen, hvor bør du begynne</text>
-<rect x="1240" y="222" width="72.72" height="26" rx="13.0" fill="#ffffff" stroke="#7e5ee8" stroke-width="1"/>
-<text x="1276.36" y="240.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">Endres</text>
-<rect x="60" y="300" width="320" height="370" rx="2" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
-<text x="80" y="338" font-family="Roboto, Arial, sans-serif" font-size="21" font-weight="700" fill="#274247" text-anchor="start">Regler</text>
-<text x="80" y="362" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#5e787a" text-anchor="start">regler</text>
-<rect x="80" y="380" width="170.16" height="26" rx="13.0" fill="#ffffff" stroke="#7e5ee8" stroke-width="1"/>
-<text x="165.07999999999998" y="398.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">regler-for-ki-bruk</text>
-<rect x="80" y="418" width="170.16" height="26" rx="13.0" fill="#ffffff" stroke="#7e5ee8" stroke-width="1"/>
-<text x="165.07999999999998" y="436.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">data-og-personvern</text>
-<rect x="80" y="456" width="137.68" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
-<text x="148.84" y="474.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">beskytt-repoet</text>
-<rect x="80" y="494" width="88.96" height="26" rx="13.0" fill="#ffffff" stroke="#7e5ee8" stroke-width="1"/>
-<text x="124.47999999999999" y="512.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">/verktoy</text>
-<rect x="80" y="532" width="97.08" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
-<text x="128.54" y="550.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">/modeller</text>
-<rect x="80" y="570" width="121.44" height="26" rx="13.0" fill="#f2f0ff" stroke="#7e5ee8" stroke-width="1" stroke-dasharray="8 6"/>
-<text x="140.72" y="588.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">endringslogg</text>
-<rect x="400" y="300" width="320" height="370" rx="2" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
-<text x="420" y="338" font-family="Roboto, Arial, sans-serif" font-size="21" font-weight="700" fill="#274247" text-anchor="start">Kom i gang</text>
-<text x="420" y="362" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#5e787a" text-anchor="start">start + verktoy</text>
-<rect x="420" y="380" width="105.19999999999999" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
-<text x="472.6" y="398.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">kom-i-gang</text>
-<rect x="420" y="418" width="145.8" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
-<text x="492.9" y="436.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">oppsett-vs-code</text>
-<rect x="420" y="456" width="153.92" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
-<text x="496.96" y="474.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">oppsett-opencode</text>
-<rect x="420" y="494" width="137.68" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
-<text x="488.84000000000003" y="512.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">andre-klienter</text>
-<rect x="420" y="532" width="113.32" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
-<text x="476.65999999999997" y="550.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">velg-modell</text>
-<rect x="420" y="570" width="137.68" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
-<text x="488.84000000000003" y="588.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">spar-kostnader</text>
-<rect x="740" y="300" width="320" height="370" rx="2" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
-<text x="760" y="338" font-family="Roboto, Arial, sans-serif" font-size="21" font-weight="700" fill="#274247" text-anchor="start">Tilpasning</text>
-<text x="760" y="362" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#5e787a" text-anchor="start">oppsett</text>
-<rect x="760" y="380" width="186.39999999999998" height="26" rx="13.0" fill="#ffffff" stroke="#7e5ee8" stroke-width="1"/>
-<text x="853.2" y="398.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">filer-agentene-leser</text>
-<rect x="760" y="418" width="145.8" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
-<text x="832.9" y="436.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">skriv-agents-md</text>
-<rect x="760" y="456" width="194.51999999999998" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
-<text x="857.26" y="474.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">lag-instruksjonsfiler</text>
-<rect x="760" y="494" width="145.8" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
-<text x="832.9" y="512.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">lag-promptfiler</text>
-<rect x="760" y="532" width="105.19999999999999" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
-<text x="812.6" y="550.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">lag-skills</text>
-<rect x="760" y="570" width="113.32" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
-<text x="816.66" y="588.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">lag-agenter</text>
-<rect x="760" y="608" width="145.8" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
-<text x="832.9" y="626.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">forbered-repoet</text>
-<rect x="1080" y="300" width="320" height="370" rx="2" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
-<text x="1100" y="338" font-family="Roboto, Arial, sans-serif" font-size="21" font-weight="700" fill="#274247" text-anchor="start">Praksis</text>
-<text x="1100" y="362" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#5e787a" text-anchor="start">koding + kvalitet</text>
-<rect x="1100" y="380" width="194.51999999999998" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
-<text x="1197.26" y="398.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">skriv-presise-prompts</text>
-<rect x="1100" y="418" width="218.88" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
-<text x="1209.44" y="436.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">forsta-eksisterende-kode</text>
-<rect x="1100" y="456" width="145.8" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
-<text x="1172.9" y="474.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">store-endringer</text>
-<rect x="1100" y="494" width="105.19999999999999" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
-<text x="1152.6" y="512.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">feilsoking</text>
-<rect x="1100" y="532" width="162.04" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
-<text x="1181.02" y="550.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">verifiser-og-test</text>
-<rect x="1100" y="570" width="162.04" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
-<text x="1181.02" y="588.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">gjennomga-ki-kode</text>
-<rect x="1100" y="608" width="218.88" height="26" rx="13.0" fill="#ffffff" stroke="#7e5ee8" stroke-width="1"/>
-<text x="1209.44" y="626.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">styrker-og-begrensninger</text>
-<rect x="60" y="690" width="320" height="276" rx="2" fill="#f2f0ff" stroke="#7e5ee8" stroke-width="1" stroke-dasharray="8 6"/>
-<text x="80" y="728" font-family="Roboto, Arial, sans-serif" font-size="21" font-weight="700" fill="#4b2fb0" text-anchor="start">Bevisst bruk</text>
-<text x="80" y="752" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#5e787a" text-anchor="start">ny kategori</text>
-<rect x="80" y="770" width="162.04" height="26" rx="13.0" fill="#f2f0ff" stroke="#7e5ee8" stroke-width="1" stroke-dasharray="8 6"/>
-<text x="161.01999999999998" y="788.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">grønn og rød sone</text>
-<rect x="80" y="808" width="129.56" height="26" rx="13.0" fill="#f2f0ff" stroke="#7e5ee8" stroke-width="1" stroke-dasharray="8 6"/>
-<text x="144.78" y="826.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">KI-kompetanse</text>
-<rect x="400" y="690" width="320" height="276" rx="2" fill="#ffffff" stroke="#b9c5c6" stroke-width="1" stroke-dasharray="6 5"/>
-<text x="420" y="728" font-family="Roboto, Arial, sans-serif" font-size="21" font-weight="700" fill="#5e787a" text-anchor="start">For statistikere</text>
-<text x="420" y="752" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#5e787a" text-anchor="start">ny kategori</text>
-<rect x="420" y="770" width="145.8" height="26" rx="13.0" fill="#ffffff" stroke="#b9c5c6" stroke-width="1" stroke-dasharray="6 5"/>
-<text x="492.9" y="788.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#5e787a" text-anchor="middle">inngang i Dapla</text>
-<rect x="420" y="808" width="129.56" height="26" rx="13.0" fill="#ffffff" stroke="#b9c5c6" stroke-width="1" stroke-dasharray="6 5"/>
-<text x="484.78" y="826.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#5e787a" text-anchor="middle">utkast fra v1</text>
-<rect x="740" y="690" width="320" height="276" rx="2" fill="#f2f0ff" stroke="#7e5ee8" stroke-width="1" stroke-dasharray="8 6"/>
-<text x="760" y="728" font-family="Roboto, Arial, sans-serif" font-size="21" font-weight="700" fill="#4b2fb0" text-anchor="start">Nytt og innsikt</text>
-<text x="760" y="752" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#5e787a" text-anchor="start">senere</text>
-<rect x="760" y="770" width="80.84" height="26" rx="13.0" fill="#f2f0ff" stroke="#7e5ee8" stroke-width="1" stroke-dasharray="8 6"/>
-<text x="800.42" y="788.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">nyheter</text>
-<rect x="760" y="808" width="72.72" height="26" rx="13.0" fill="#f2f0ff" stroke="#7e5ee8" stroke-width="1" stroke-dasharray="8 6"/>
-<text x="796.36" y="826.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">måling</text>
-<rect x="1080" y="690" width="320" height="276" rx="2" fill="#f2f0ff" stroke="#7e5ee8" stroke-width="1" stroke-dasharray="8 6"/>
-<text x="1100" y="728" font-family="Roboto, Arial, sans-serif" font-size="21" font-weight="700" fill="#4b2fb0" text-anchor="start">Om</text>
-<text x="1100" y="752" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#5e787a" text-anchor="start">ny side</text>
-<rect x="1100" y="770" width="105.19999999999999" height="26" rx="13.0" fill="#f2f0ff" stroke="#7e5ee8" stroke-width="1" stroke-dasharray="8 6"/>
-<text x="1152.6" y="788.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">KI-gruppen</text>
-<rect x="1100" y="808" width="137.68" height="26" rx="13.0" fill="#f2f0ff" stroke="#7e5ee8" stroke-width="1" stroke-dasharray="8 6"/>
-<text x="1168.84" y="826.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">slik bidrar du</text>
-<rect x="1100" y="846" width="88.96" height="26" rx="13.0" fill="#f2f0ff" stroke="#7e5ee8" stroke-width="1" stroke-dasharray="8 6"/>
-<text x="1144.48" y="864.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">ordliste</text>
-<rect x="1100" y="884" width="97.08" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
-<text x="1148.54" y="902.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">ressurser</text>
+<rect x="592.0" y="1027" width="26" height="22" rx="2" fill="#f3f5f5" stroke="#b9c5c6" stroke-width="1"/>
+<text x="628.0" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#274247" text-anchor="start">Utenfor ki-praksis</text>
+<text x="1860" y="1046" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="end">04.12.2026 · Versjon 2.2, skisse til diskusjon · KI-gruppen, avdeling 700</text>
+<rect x="60" y="196" width="320" height="322" rx="2" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
+<text x="80" y="232" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#274247" text-anchor="start">Kom i gang</text>
+<text x="80" y="254" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#5e787a" text-anchor="start">start</text>
+<rect x="80" y="270" width="162.04" height="26" rx="13.0" fill="#ffffff" stroke="#7e5ee8" stroke-width="1"/>
+<text x="161.01999999999998" y="288.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">forside: for hvem</text>
+<rect x="80" y="304" width="105.19999999999999" height="26" rx="13.0" fill="#ffffff" stroke="#7e5ee8" stroke-width="1"/>
+<text x="132.6" y="322.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">kom-i-gang</text>
+<rect x="80" y="338" width="97.08" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
+<text x="128.54" y="356.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">ressurser</text>
+<rect x="400" y="196" width="320" height="322" rx="2" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
+<text x="420" y="232" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#274247" text-anchor="start">Verktøy og oppsett</text>
+<text x="420" y="254" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#5e787a" text-anchor="start">verktoy</text>
+<rect x="420" y="270" width="145.8" height="26" rx="13.0" fill="#ffffff" stroke="#7e5ee8" stroke-width="1"/>
+<text x="492.9" y="288.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">oppsett-vs-code</text>
+<rect x="420" y="304" width="153.92" height="26" rx="13.0" fill="#ffffff" stroke="#7e5ee8" stroke-width="1"/>
+<text x="496.96" y="322.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">oppsett-opencode</text>
+<rect x="420" y="338" width="137.68" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
+<text x="488.84000000000003" y="356.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">andre-klienter</text>
+<rect x="420" y="372" width="105.19999999999999" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
+<text x="472.6" y="390.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">feilsoking</text>
+<rect x="420" y="406" width="153.92" height="26" rx="13.0" fill="#ffffff" stroke="#7e5ee8" stroke-width="1"/>
+<text x="496.96" y="424.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">/verktoy: venter</text>
+<rect x="420" y="440" width="97.08" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
+<text x="468.54" y="458.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">/modeller</text>
+<rect x="740" y="196" width="320" height="322" rx="2" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
+<text x="760" y="232" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#274247" text-anchor="start">Regler og rammer</text>
+<text x="760" y="254" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#5e787a" text-anchor="start">regler</text>
+<rect x="760" y="270" width="170.16" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
+<text x="845.08" y="288.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">regler-for-ki-bruk</text>
+<rect x="760" y="304" width="170.16" height="26" rx="13.0" fill="#ffffff" stroke="#7e5ee8" stroke-width="1"/>
+<text x="845.08" y="322.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">data-og-personvern</text>
+<rect x="760" y="338" width="129.56" height="26" rx="13.0" fill="#f2f0ff" stroke="#7e5ee8" stroke-width="1" stroke-dasharray="8 6"/>
+<text x="824.78" y="356.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">KI-kompetanse</text>
+<rect x="760" y="372" width="121.44" height="26" rx="13.0" fill="#f2f0ff" stroke="#7e5ee8" stroke-width="1" stroke-dasharray="8 6"/>
+<text x="820.72" y="390.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">endringslogg</text>
+<rect x="1080" y="196" width="320" height="322" rx="2" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
+<text x="1100" y="232" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#274247" text-anchor="start">Skrive kode med KI</text>
+<text x="1100" y="254" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#5e787a" text-anchor="start">koding</text>
+<rect x="1100" y="270" width="194.51999999999998" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
+<text x="1197.26" y="288.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">skriv-presise-prompts</text>
+<rect x="1100" y="304" width="218.88" height="26" rx="13.0" fill="#ffffff" stroke="#7e5ee8" stroke-width="1"/>
+<text x="1209.44" y="322.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">styrker-og-begrensninger</text>
+<rect x="1100" y="338" width="218.88" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
+<text x="1209.44" y="356.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">forsta-eksisterende-kode</text>
+<rect x="1100" y="372" width="113.32" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
+<text x="1156.66" y="390.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">velg-modell</text>
+<rect x="1100" y="406" width="145.8" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
+<text x="1172.9" y="424.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">store-endringer</text>
+<rect x="1100" y="440" width="137.68" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
+<text x="1168.84" y="458.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">spar-kostnader</text>
+<rect x="1100" y="474" width="121.44" height="26" rx="13.0" fill="#f2f0ff" stroke="#7e5ee8" stroke-width="1" stroke-dasharray="8 6"/>
+<text x="1160.72" y="492.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">bevisst-bruk</text>
+<rect x="60" y="536" width="320" height="450" rx="2" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
+<text x="80" y="572" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#274247" text-anchor="start">Kvalitet og gjennomgang</text>
+<text x="80" y="594" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#5e787a" text-anchor="start">kvalitet</text>
+<rect x="80" y="610" width="162.04" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
+<text x="161.01999999999998" y="628.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">verifiser-og-test</text>
+<rect x="80" y="644" width="162.04" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
+<text x="161.01999999999998" y="662.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">gjennomga-ki-kode</text>
+<rect x="400" y="536" width="320" height="450" rx="2" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
+<text x="420" y="572" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#274247" text-anchor="start">Gjør repoet klart</text>
+<text x="420" y="594" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#5e787a" text-anchor="start">oppsett</text>
+<rect x="420" y="610" width="145.8" height="26" rx="13.0" fill="#ffffff" stroke="#7e5ee8" stroke-width="1"/>
+<text x="492.9" y="628.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">forbered-repoet</text>
+<rect x="420" y="644" width="186.39999999999998" height="26" rx="13.0" fill="#ffffff" stroke="#7e5ee8" stroke-width="1"/>
+<text x="513.2" y="662.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">filer-agentene-leser</text>
+<rect x="420" y="678" width="145.8" height="26" rx="13.0" fill="#ffffff" stroke="#7e5ee8" stroke-width="1"/>
+<text x="492.9" y="696.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">skriv-agents-md</text>
+<rect x="420" y="712" width="194.51999999999998" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
+<text x="517.26" y="730.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">lag-instruksjonsfiler</text>
+<rect x="420" y="746" width="145.8" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
+<text x="492.9" y="764.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">lag-promptfiler</text>
+<rect x="420" y="780" width="105.19999999999999" height="26" rx="13.0" fill="#ffffff" stroke="#7e5ee8" stroke-width="1"/>
+<text x="472.6" y="798.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">lag-skills</text>
+<rect x="420" y="814" width="170.16" height="26" rx="13.0" fill="#f2f0ff" stroke="#7e5ee8" stroke-width="1" stroke-dasharray="8 6"/>
+<text x="505.08" y="832.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">bruk-felles-skills</text>
+<rect x="420" y="848" width="113.32" height="26" rx="13.0" fill="#f0f8f9" stroke="#274247" stroke-width="1"/>
+<text x="476.65999999999997" y="866.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#274247" text-anchor="middle">lag-agenter</text>
+<rect x="420" y="882" width="137.68" height="26" rx="13.0" fill="#ffffff" stroke="#7e5ee8" stroke-width="1"/>
+<text x="488.84000000000003" y="900.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">beskytt-repoet</text>
+<rect x="740" y="536" width="320" height="450" rx="2" fill="#f2f0ff" stroke="#7e5ee8" stroke-width="1" stroke-dasharray="8 6"/>
+<text x="760" y="572" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#4b2fb0" text-anchor="start">For statistikere</text>
+<text x="760" y="594" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#5e787a" text-anchor="start">statistiker, ny kategori</text>
+<rect x="760" y="610" width="105.19999999999999" height="26" rx="13.0" fill="#f2f0ff" stroke="#7e5ee8" stroke-width="1" stroke-dasharray="8 6"/>
+<text x="812.6" y="628.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#4b2fb0" text-anchor="middle">kategorien</text>
+<rect x="760" y="644" width="129.56" height="26" rx="13.0" fill="#ffffff" stroke="#b9c5c6" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="824.78" y="662.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#5e787a" text-anchor="middle">utkast fra v1</text>
+<rect x="760" y="678" width="178.28" height="26" rx="13.0" fill="#ffffff" stroke="#b9c5c6" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="849.14" y="696.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#5e787a" text-anchor="middle">verktøy i Dapla Lab</text>
+<rect x="760" y="712" width="145.8" height="26" rx="13.0" fill="#ffffff" stroke="#b9c5c6" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="832.9" y="730.04" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#5e787a" text-anchor="middle">lisens via S724</text>
+<rect x="1080" y="536" width="320" height="450" rx="2" fill="#f3f5f5" stroke="#b9c5c6" stroke-width="1"/>
+<text x="1100" y="572" font-family="Roboto, Arial, sans-serif" font-size="20" font-weight="700" fill="#5e787a" text-anchor="start">Utenfor ki-praksis</text>
+<text x="1100" y="594" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#5e787a" text-anchor="start">avgjøres av andre</text>
+<text x="1100" y="632" font-family="Roboto, Arial, sans-serif" font-size="18" font-weight="700" fill="#5e787a" text-anchor="start">A</text>
+<text x="1126" y="632" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#274247" text-anchor="start">Upubliserte tall</text>
+<text x="1126" y="656" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="start">github-copilot punkt 6,</text>
+<text x="1126" y="676" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="start">Tech Lead Forum</text>
+<text x="1100" y="720" font-family="Roboto, Arial, sans-serif" font-size="18" font-weight="700" fill="#5e787a" text-anchor="start">B</text>
+<text x="1126" y="720" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#274247" text-anchor="start">Eier av ssb-agent-skills</text>
+<text x="1126" y="744" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="start">og kriterier for</text>
+<text x="1126" y="764" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="start">å ta inn en skill</text>
+<text x="1100" y="808" font-family="Roboto, Arial, sans-serif" font-size="18" font-weight="700" fill="#5e787a" text-anchor="start">C</text>
+<text x="1126" y="808" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#274247" text-anchor="start">Omfanget av ADR0039</text>
+<text x="1126" y="832" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="start">alle repoer, eller bare</text>
+<text x="1126" y="852" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="start">applikasjonsutvikling?</text>
+<text x="1100" y="896" font-family="Roboto, Arial, sans-serif" font-size="18" font-weight="700" fill="#5e787a" text-anchor="start">D</text>
+<text x="1126" y="896" font-family="Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#274247" text-anchor="start">Statistikersporet</text>
+<text x="1126" y="920" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="start">S724, Tech Lead Forum,</text>
+<text x="1126" y="940" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#5e787a" text-anchor="start">Sikkerhetssenteret</text>
 </svg>
